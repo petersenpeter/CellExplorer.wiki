@@ -1,0 +1,1 @@
+![Cell inspector](http://buzsakilab.com/wp/wp-content/uploads/2018/10/CellInspectorScreenshot.png)
