@@ -8,3 +8,5 @@ Download the repository and add it to your Matlab setpath. There are two test da
 ## Features
 The GUI have 6 plots, where the top row shows population level displays and the bottom row shows the Spike waveform, the ACG and a customisable plot.  for the selected cell. Further there is a table with metrics for selected cells and navigational elements on both sides. The left side is focused on navigation for the custom population level plot and the right side has the remaining elements for navigation, classification and customization of the display. There are further a number of shortcuts allowing for easier navigation. The list of shortcuts can be viewed by pressen 'H'.
 
+Learn more about the metrics here: https://github.com/petersenpeter/Cell-Inspector/wiki/Cell-metrics
+
