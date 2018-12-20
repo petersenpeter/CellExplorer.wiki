@@ -24,7 +24,10 @@ Region: Brain regions assignment to the selected cell according to the Allan Ins
 Label: Assign a label to the selected cell.
 
 *** Display Settings
-The Display Settings panel allows you to customize the plots in the Cell inspector. The top list defines the displayed cell-types. The Custom plot options dropdown contains the available options like the Firing rate map, Ripple triggered cell average, Ripple triggered average within the shank, all associated with the selected cell.
+The Display Settings panel allows you to customize the plots in the Cell inspector. 
+Cell-type list: Defines the displayed cell-types. 
+
+Custom plot options: A dropdown contains the available options like the Firing rate map, Ripple triggered cell average, Ripple triggered average within the shank, all associated with the selected cell.
 
 ACG Fit: displays the triple exponential fit (fitting parameters available in cell_metrics).
 
@@ -52,6 +55,6 @@ Show Z: Whether to display the third axis
 
 Select plot style: Allows you to display a double histogram along the X and Y axes. A smooth or a stairs histogram can be selected. Only the X and Y axes are displayed here.
 
-Select color group: A dropdown menu with cell-array metrics, which allows you to group the cells according to these metrics including, Deep-Superficial, Brain regions, Labels. When selecting another option than cell-types, two new menu items appears below the dropdown that allows you to select a subset of groups in the scatter plots, and further combine this selection with a potential subset selection in Cell types.
+Select color group: A dropdown menu with cell-array metrics, which allows you to group the cells according to these metrics including, Deep-Superficial, Brain regions and Labels. When selecting another option than cell-types, two new menu items appears below the dropdown that allows you to select a subset of groups in the scatter plots, and further combine this selection with a potential subset selection in Cell types.
 
 Group by cell-type: Allows you to define a subset of cells that fulfills both the selection in cell-types and the selection in color group, but group the data according to cell types.
