@@ -3,7 +3,7 @@
 The Cell-Inspector is a Matlab GUI for inspecting and classifying spike sorted single units acquired using extracellular electrodes, like silicon probes or tetrodes.
 
 Wiki sections: 
-* Installation and introduction are in the sections below
+* [Installation and introduction](https://github.com/petersenpeter/Cell-Inspector/wiki#installation): in the sections below
 * [Definition of the standard cell metrics](https://github.com/petersenpeter/Cell-Inspector/wiki/Cell-metrics)
 * [How the metrics are stored](https://github.com/petersenpeter/Cell-Inspector/wiki/Cell_metrics-matlab-structure)
 * [Interface panels](https://github.com/petersenpeter/Cell-Inspector/wiki/Interface-panels)
