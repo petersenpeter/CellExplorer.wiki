@@ -11,8 +11,8 @@
 ** Cell assignment actions
 - 1-9 : Assign Cell-types
 - D : Assign Deep
-_ S : Assign Superficial
-_ C : Assign Cortical
+- S : Assign Superficial
+- C : Assign Cortical
 - U : Assign Unknown
 - B : Assign Brain region
 - L : Assign Label
