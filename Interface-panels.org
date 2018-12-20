@@ -2,16 +2,24 @@ The interface consists of 5 panels on either side of the graphs: The right side 
 
 *** Navigation panel
 The Navigation panel allows you can navigate and select which cell to display.
+
 Right arrow: navigate to the next cell (n+1).
+
 Left arrow: navigate to the previous cell (n-1).
-X Select: allows you to select a cell from the plot.  You can select a cell from any of the scatter plots, the waveforms or the ACGs. You can go to a specific id or session (batch mode). 
+
+X Select: allows you to select a cell from the plot.  You can select a cell from any of the scatter plots, the waveforms or the ACGs. You can go to a specific id or session (batch mode).
+
 GoTo: Opens a dialog box that allows you go to a specific cell number or to a specific session, when visualizing a batch of sessions.
+
 Further, there are many keyboard shortcuts that allow you to quickly navigate your data. Press H in the cell inspector to learn Keyboard shortcuts. 
 
 *** Cell Assignment panel
 The cell assignment panel allows you to do relevant cell-assignments such as cell-type, Deep/Superficial, Brain region or Labels. 
+
 Cell-type list: You can assign/change cell-type of a single cell by clicking the cell-type in the list of cell-types. 
+
 O Polygon: Perform cell classification on a group of cells by drawing a polygon circling the points in either of the scatter plots, waveforms, or ACGs. 
+
 Region: Brain regions assignment to the selected cell according to the Allan Institute Brain Atlas.
 Label: Assign a label to the selected cell.
 
