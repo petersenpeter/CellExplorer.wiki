@@ -1,3 +1,5 @@
+[[http://buzsakilab.com/wp/wp-content/uploads/2018/11/CellInspectorScreenshot2.png]]
+
 The interface consists of 5 panels on either side of the graphs: The right side of the GUI consists of the Navigation panel, Cell Assignment panel, Display Settings panel and the File handling panel. The left side has the Plot selection panel. The panels are described in details below.
 
 *** Navigation panel
