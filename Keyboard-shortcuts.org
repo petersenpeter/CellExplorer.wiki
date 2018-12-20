@@ -1,5 +1,5 @@
 # Keyboard shortcuts
-## Navigation
+* ## Navigation
 < : Navigate to next cell
 > : Navigate to previous cell
 .  : Navigate to next cell with same class
