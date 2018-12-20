@@ -1,4 +1,6 @@
 * Keyboard shortcuts
+Keyboard shortcuts allow you to quickly interact with your data in the Cell inspector. Pressing H in the cell inspector will show available shortcuts.
+
 *** Navigation
 - < : Navigate to next cell
 - > : Navigate to previous cell
