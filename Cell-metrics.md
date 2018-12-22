@@ -1,4 +1,4 @@
-Standard cell metrics are described below:
+Standard cell metrics below:
 
 ## General
 1. Putative cell type
