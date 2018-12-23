@@ -18,5 +18,5 @@ The GUI has 6 plots, where the top row shows population level displays and the b
 ### Metrics table in interface
 The table contains all numeric values for the selected cell and is updated as you navigate the interface. 
 
-### Terminal line
+### Terminal line in interface
 At the bottom of the interface, a terminal line is displayed that contains information to last action performed. Detailed information is available in the Matlab terminal when necessary. 
