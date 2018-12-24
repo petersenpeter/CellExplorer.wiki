@@ -1,4 +1,4 @@
-Allows the user to customize the cell-inspector. Below all preferences are described in details.
+Allows the user to customize the cell-inspector. Preferences are located in CellInspector_Preferences.m and can be accessed by pressing P in the Cell-inspector. Below the preferences and options are described in details.
 
 ### Display settings
 1. ACG_type : ['Normal' (100ms), 'Wide' (1s), 'Narrow' (30ms)]
