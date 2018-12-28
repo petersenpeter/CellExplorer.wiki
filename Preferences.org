@@ -1,23 +1,23 @@
 Allows the user to customize the cell-inspector. Preferences are located in CellInspector_Preferences.m and can be accessed by pressing P in the Cell-inspector. Below the preferences and options are described in details.
 
-### Display settings
+*** Display settings
 1. ACG_type : ['Normal' (100ms), 'Wide' (1s), 'Narrow' (30ms)]
 1. ACGPlotIn : ['Single', 'All', 'tSNE']
 1. WaveformsPlotIn : ['Single', 'All', 'tSNE']
 1. MonoSynDispIn : ['None', 'Selected', 'All']
 1. DisplayMetricsTable : [0, 1]
 
-### Initial data displayed in the customPlot
+*** Initial data displayed in the customPlot
 1. plotXdata : 'FiringRate' 
 1. plotYdata : 'PeakVoltage' 
 1. plotZdata : 'TroughToPeak' 
 
-### Cell type classification definitions
+*** Cell type classification definitions
 1. classNames : {'Unknown','Pyramidal Cell 1','Pyramidal Cell 2','Pyramidal Cell 3','Narrow Interneuron','Wide Interneuron'};
 1. deepSuperficialNames : {'Unknown','Cortical','Deep','Superficial'};
 
-### Cell type classification colors
+*** Cell type classification colors
 1. classColors = [[.5,.5,.5];[.2,.2,.8];[.2,.8,.2];[0.2,0.8,0.8];[.8,.2,.2];[0.8,0.2,0.8]];
 
-### Fields used to define the tSNE space
+*** Fields used to define the tSNE space
 1. tSNE_fields : {'FiringRate','ThetaModulationIndex','BurstIndex_Mizuseki2012','TroughToPeak','AB_ratio','BurstIndex_Royer2012','ACG_tau_rise','ACG_tau_burst','ACG_h','ACG_tau_decay','CV2','BurstIndex_Doublets','ThetaPhaseTrough','ThetaEntrainment','derivative_TroughtoPeak'}; % derivative_TroughtoPeak
