@@ -1,4 +1,4 @@
-![Cell inspector](http://buzsakilab.com/wp/wp-content/uploads/2018/11/CellInspectorScreenshot2.png)
+![Cell inspector](https://buzsakilab.com/wp/wp-content/uploads/2018/12/CellInspectorScreenshot3.png)
 
 The Cell-Inspector is a Matlab GUI for inspecting and classifying spike sorted single units acquired using extracellular electrodes, like silicon probes or tetrodes.
 
