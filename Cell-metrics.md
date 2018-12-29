@@ -49,9 +49,9 @@ Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscie
 
 ## Sharp wave ripple metrics
 1. Ripple modulation index (How strongly the cell is modulation by ripples)
-1. Ripple peak delay
-1. Deep Superficial
-1. Deep Superficial depth (in um)
+1. Ripple peak delay: Calculated from a ripple triggered average. The delay between the ripple peak and the peak response of the ripple triggered average response.
+1. Deep-Superficial [Unknown, Cortical, Superficial, Deep].
+1. Deep Superficial depth (in um).
 
 ## Theta oscillation metrics
 1. Theta phase peak
@@ -59,12 +59,13 @@ Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscie
 1. Theta entrainment
 
 ## Spatial metrics
+The spatial metrics are all based on average firing rate map.
 1. Spatial coverage index: Defined from the inverse cumulative distribution, where bins are sorted by decreasing rate. The 75 percentile point defines the spatial coverage by the fraction of bins below and above the point  [(defined by Royer et al., NN 2012)](http://www.buzsakilab.com/content/PDFs/Royer2012.pdf)
-1. Spatial Gini coefficient: Defined by the [Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) of the firing rate map.
-1. Spatial Coherence: Defined by the degree of correlation between the firing rate map and a hollow convolution with the same map ()
-1. Spatial peak firing rate (Hz): Defined as the peak value from the firing rate map
+1. Spatial Gini coefficient: Defined as the [Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) of the firing rate map.
+1. Spatial Coherence: Defined by the degree of correlation between the firing rate map and a hollow convolution with the same map (reference?)
+1. Spatial peak firing rate (Hz): Defined as the peak rate from the firing rate map.
 1. Place cell (binary, measure by Mizuseki metrics)
-1. Place fields count
+1. Place fields count. Defined as the number of intervals along the firing rate map that fullfills a number of spatial criteria: minimum rate of 2Hz and above 10% of the maximum firing rate bin and minimum of 4 connecting bins. The cell further has to have a spatial coherence greater than 0.6 (Mizuseki et al ?).
 
 ## Other metrics
 1. Promoter
