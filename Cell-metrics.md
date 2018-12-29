@@ -59,10 +59,10 @@ Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscie
 1. Theta entrainment
 
 ## Spatial metrics
-1. Spatial coverage index [(Royer et al., NN 2012)](http://www.buzsakilab.com/content/PDFs/Royer2012.pdf)
-1. Spatial Gini coefficient. 
-1. Spatial Coherence
-1. Spatial peak firing rate (Hz)
+1. Spatial coverage index: Defined from the inverse cumulative distribution, where bins are sorted by decreasing rate. The 75 percentile point defines the spatial coverage by the fraction of bins below and above the point  [(defined by Royer et al., NN 2012)](http://www.buzsakilab.com/content/PDFs/Royer2012.pdf)
+1. Spatial Gini coefficient: Defined by the [Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) of the firing rate map.
+1. Spatial Coherence: Defined by the degree of correlation between the firing rate map and a hollow convolution with the same map ()
+1. Spatial peak firing rate (Hz): Defined as the peak value from the firing rate map
 1. Place cell (binary, measure by Mizuseki metrics)
 1. Place fields count
 
