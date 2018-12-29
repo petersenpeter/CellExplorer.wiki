@@ -1,5 +1,5 @@
 *** Adding your own metrics
-You can add your metrics either as numeric values or string arrays. String arrays allow you to group your data by the unique strings set within features, but can only be plotted in discrete points. All features in the cell metrics are automatically available in the cell inspector if they contain N values.
+You can add your metrics either as numeric values or string arrays. String arrays allow you to group your data by the unique strings set within features, and can be plotted in discrete values. All features in the cell metrics are automatically available in the cell inspector if they contain N values.
 
 *** Adding your own custom plot (e.g. spike triggered average response)
 The cell inspector automatically detects if a metric has a MxN matrix (N: number of cell, M: vector per cell) within the cell metrics and makes the metric available in the custom plot. This allows you to easily add a relevant PSTH or a histogram to better characterize your cells. The x axis can be specified by including a vector with M values in a subfield named as the metric in the structure cell_metrics.General.timeaxis.metricName
