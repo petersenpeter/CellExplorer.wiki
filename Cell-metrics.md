@@ -2,37 +2,35 @@ Standard cell metrics below:
 
 ## General
 1. Putative cell type
-1. Brain region
-1. Animal
-1. Sex
+1. Brain region: [Allan institute Brain atlas acronyms](http://atlas.brain-map.org/atlas?atlas=1).
+1. Animal: Unique name of animal.
+1. Sex [Male, Female, Unknown].
 1. Species
 1. Strain
 1. Genetic line
-1. Spike group
-1. Max channel
+1. Spike group: Shank number / spike group. 
+1. Max channel: The channel where the spike has the largest amplitude.
 1. Labels
 
 ## Spike based metrics
-1. Spike count
-1. Firing rate (Hz)
-1. CV2
-1. Refractory period violation (‰)
-1. Burst index (Mizuseki 2012)
+1. Spike count.
+1. Firing rate (Hz): Spike count normalized by the interval between the first and the last spike.
+1. CV2. 
+1. Refractory period violation (‰): Fraction of ISI less than 2ms.
+1. Burst index (Mizuseki 2012): Fraction of spikes with a neighboring ISI < 6ms as defined in [Mizuseki et al. Hippocampus 2012](http://www.buzsakilab.com/content/PDFs/Mizuseki2012.pdf).
 
 ## Waveform based metrics
-1. Spike waveform
-1. Peak voltage is defined from the channel with the maximum waveform. max(waveform)-min(waveform). 
+1. Spike waveform. Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.  
 1. Trough-to-peak latency is defined from the trough to the following peak of the waveform. 
 1. Waveform asymmetry: the ratio between the two positive peaks (peakB-peakA)/(peakA+peakB)
-1. Peak voltage (µV)
-1. Trough to peak latency (ms)
+1. Peak voltage (µV) Defined from the channel with the maximum waveform (highpass filtered). max(waveform)-min(waveform).
+1. Trough to peak latency (ms). 
 1. peakBA ratio
 
 ## PCA feature based metrics
-Isolation distance and L-ratio as defined by Schmitzer-Torbert et al. Neuroscience. 2005.
-
+Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscience. 2005.](https://www.ncbi.nlm.nih.gov/pubmed/15680687)
 1. Isolation distance
-1. L Ratio
+1. L-ratio
 
 ## ACG & CCG based metrics
 1. Autocorrelogram, Wide: -1000ms:1:1000ms, Narrow: -50ms:0.5:50ms.
@@ -61,8 +59,8 @@ Isolation distance and L-ratio as defined by Schmitzer-Torbert et al. Neuroscien
 1. Theta entrainment
 
 ## Spatial metrics
-1. SpatialCoverage
-1. Spatial Gini coefficient
+1. Spatial coverage index [(Royer et al., NN 2012)](http://www.buzsakilab.com/content/PDFs/Royer2012.pdf)
+1. Spatial Gini coefficient. 
 1. Spatial Coherence
 1. Spatial peak firing rate (Hz)
 1. Place cell (binary, measure by Mizuseki metrics)
