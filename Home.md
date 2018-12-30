@@ -4,7 +4,7 @@ The Cell-Inspector is a Matlab GUI for inspecting and classifying spike sorted s
 
 Wiki sections: 
 * [Installation and introduction](https://github.com/petersenpeter/Cell-Inspector/wiki#installation) (sections below)
-* [Definition of the standard cell metrics](https://github.com/petersenpeter/Cell-Inspector/wiki/Cell-metrics)
+* [Standard cell metrics](https://github.com/petersenpeter/Cell-Inspector/wiki/Cell-metrics)
 * [Adding your own metrics](https://github.com/petersenpeter/Cell-Inspector/wiki/Adding-your-own-metrics)
 * [Interface panels](https://github.com/petersenpeter/Cell-Inspector/wiki/Interface-panels)
 * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Inspector/wiki/Keyboard-shortcuts)
