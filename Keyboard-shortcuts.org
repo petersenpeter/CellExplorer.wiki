@@ -22,6 +22,9 @@ Keyboard shortcuts allow you to quickly interact with your data in the Cell insp
 - R : Reclassify cell types
 
 *** Other shortcuts
-- M : Calculate and display significance matrix for all metrics
+- K : Calculate and display significance matrix for all metrics (KS-test)
 - P : Open preferences for the Cell-Inspector
 - H : Open list of keyboard shortcuts
+- M : Show/Hide menubar
+- N : Change layout (6, 5 or 4 subplots)
+
