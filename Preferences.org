@@ -13,8 +13,8 @@ Allows the user to customize the cell-inspector. Preferences are located in Cell
 1. plotZdata : 'TroughToPeak' 
 
 *** Cell type classification definitions
-1. classNames : {'Unknown','Pyramidal Cell 1','Pyramidal Cell 2','Pyramidal Cell 3','Narrow Interneuron','Wide Interneuron'};
-1. deepSuperficialNames : {'Unknown','Cortical','Deep','Superficial'};
+1. classNames : {'Unknown', 'Pyramidal Cell 1', 'Pyramidal Cell 2', 'Pyramidal Cell 3', 'Narrow Interneuron', 'Wide Interneuron'};
+1. deepSuperficialNames : {'Unknown', 'Cortical', 'Deep', 'Superficial'};
 
 *** Cell type classification colors
 1. classColors = [ [.5,.5,.5];[.2,.2,.8];[.2,.8,.2];[0.2,0.8,0.8];[.8,.2,.2];[0.8,0.2,0.8] ];
