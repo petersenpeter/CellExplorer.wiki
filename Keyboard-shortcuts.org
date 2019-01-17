@@ -6,7 +6,8 @@ Keyboard shortcuts allow you to quickly interact with your data in the Cell insp
 - . : Navigate to next cell with same class
 - , : Navigate to previous cell with same class
 - G : Go to a specific cell
-- Numpad0 : Navigate to first cell
+- X : Select cell from plot
+- Numpad0   : Navigate to first cell
 - Numpad1-9 : Navigate to next cell with that numeric class
 
 *** Cell assignment actions
@@ -21,10 +22,16 @@ Keyboard shortcuts allow you to quickly interact with your data in the Cell insp
 - Z : Undo assignment
 - R : Reclassify cell types
 
+*** Display
+- M : Show/Hide menubar
+- N : Change layout (6, 5 or 4 subplots)
+- E : Highlight excitatory cells (triangles)
+- I : Highlight inhibitory cells (circles)
+
 *** Other shortcuts
 - H : Open list of keyboard shortcuts
 - K : Calculate and display significance matrix for all metrics (KS-test)
 - P : Open preferences for the Cell-Inspector
-- M : Show/Hide menubar
-- N : Change layout (6, 5 or 4 subplots)
+- O : Open file directory for the selected cell
+
 
