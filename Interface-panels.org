@@ -13,7 +13,7 @@ X Select: allows you to select a cell from the plot. You can select a cell from 
 
 GoTo: Opens a dialog box that allows you go to a specific cell number or to a specific session, when visualizing a batch of sessions.
 
-There are many keyboard shortcuts that allow you to quickly navigate your data. Press H in the cell inspector to learn Keyboard shortcuts.
+There are many keyboard shortcuts that allow you to quickly navigate your data. Press H in the cell Explorer to learn Keyboard shortcuts.
 
 *** Cell Assignment panel
 The Cell Assignment panel allows you to perform relevant types of cell-assignments such as cell-type, Deep/Superficial, assign Brain region or Labels.
@@ -27,7 +27,7 @@ Region: Brain region assignment of the selected cell according to the Allan Inst
 Label: Assign a label to the selected cell. Labels are saved to the cell_metrics structure.
 
 *** Display Settings
-The Display Settings panel allows you to customize the plots in the Cell inspector. 
+The Display Settings panel allows you to customize the plots in the Cell Explorer. 
 Cell-type list: Defines the displayed cell-types. 
 
 Custom plot options: A dropdown contains the available options like the Firing rate map, Ripple triggered cell average, Ripple triggered average within the shank, all associated with the selected cell.
