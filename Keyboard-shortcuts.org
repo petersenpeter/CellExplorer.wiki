@@ -1,4 +1,4 @@
-Keyboard shortcuts allow you to quickly interact with your data in the Cell inspector. Pressing H in the cell inspector will show available shortcuts.
+Keyboard shortcuts allow you to quickly interact with your data in the Cell Explorer. Pressing H in the cell Explorer will show available shortcuts.
 
 *** Navigation
 - < : Navigate to next cell
@@ -31,7 +31,7 @@ Keyboard shortcuts allow you to quickly interact with your data in the Cell insp
 *** Other shortcuts
 - H : Open list of keyboard shortcuts
 - K : Calculate and display significance matrix for all metrics (KS-test)
-- P : Open preferences for the Cell-Inspector
+- P : Open preferences for the Cell Explorer
 - O : Open file directory for the selected cell
 
 
