@@ -9,8 +9,6 @@ Right arrow: navigate to the next cell (n+1).
 
 Left arrow: navigate to the previous cell (n-1).
 
-X Select: allows you to select a cell from the plot. You can select a cell from any of the scatter plots, the waveforms or the ACGs plots.
-
 GoTo: Opens a dialog box that allows you go to a specific cell number or to a specific session, when visualizing a batch of sessions.
 
 There are many keyboard shortcuts that allow you to quickly navigate your data. Press H in the cell Explorer to learn Keyboard shortcuts.
@@ -22,6 +20,8 @@ Cell-type list: You can assign/alter cell-type of the current cell by clicking a
 
 O Polygon: Perform cell classification on a group of cells by drawing a polygon circling the points in either of the scatter plots, waveforms, or ACGs. 
 
++ Cell-type: Allows you to add a new cell type.
+
 Region: Brain region assignment of the selected cell according to the Allan Institute Brain Atlas.
 
 Label: Assign a label to the selected cell. Labels are saved to the cell_metrics structure.
@@ -29,12 +29,8 @@ Label: Assign a label to the selected cell. Labels are saved to the cell_metrics
 *** Display Settings
 The Display Settings panel allows you to customize the plots in the Cell Explorer. 
 Cell-type list: Defines the displayed cell-types. 
-
-Custom plot options: A dropdown contains the available options like the Firing rate map, Ripple triggered cell average, Ripple triggered average within the shank, all associated with the selected cell.
-
-ACG Fit: displays the triple exponential fit (fitting parameters available in cell_metrics).
-
-Waveforms: display selected, all or a t-SNE scatter plot of the waveforms.
+Layout: Adjust the layout and number of cell specific plots to display: 1+3 -> 3+6
+1.-6. view: A dropdown for each of the cell plots containing available options like the Firing rate map, tSNE plots, Sharp wave-ripple, Autocorrelogram, waveform,  all plots associated with the selected cell.
 
 ACGs: display selected, all or a t-SNE scatter plot of ACGs.
 
