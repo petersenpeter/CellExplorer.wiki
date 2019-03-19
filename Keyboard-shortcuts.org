@@ -7,13 +7,14 @@ Keyboard shortcuts allow you to quickly interact with your data in the Cell Expl
 - , : Navigate to previous cell with same class
 - G : Go to a specific cell
 - X : Select cell from plot
+Page Up : Next session in batch (only in batch mode)
+Page Down : Previous session in batch (only in batch mode)
 - Numpad0   : Navigate to first cell
 - Numpad1-9 : Navigate to next cell with that numeric class
 
 *** Cell assignment actions
 - 1-9 : Assign Cell-types
 - D : Assign Deep
-- S : Assign Superficial
 - C : Assign Cortical
 - U : Assign Unknown
 - B : Assign Brain region
@@ -27,11 +28,15 @@ Keyboard shortcuts allow you to quickly interact with your data in the Cell Expl
 - N : Change layout (6, 5 or 4 subplots)
 - E : Highlight excitatory cells (triangles)
 - I : Highlight inhibitory cells (circles)
+- F : Display ACG fit
+- K : Calculate and display significance matrix for all metrics (KS-test)
+- T : (Re)calculate tSNE space from a selection of metrics
+- Space : Show action dialog for selected cells
 
 *** Other shortcuts
 - H : Open list of keyboard shortcuts
-- K : Calculate and display significance matrix for all metrics (KS-test)
+
 - P : Open preferences for the Cell Explorer
 - O : Open file directory for the selected cell
-
-
+- S : Load spike data
+- V : Visit the Github wiki
