@@ -7,3 +7,10 @@ The Cell explorer uses a single metadata structure for handling required metadat
 ### Spike format
 
 ### Event format
+The event format is a Matlab structure with the same name, e.g. sessionName.eventName.events.mat
+* timestamps
+* peaks: Timepoint of peak of the event. Allows you to describe 
+* amplitude : amplitude of the event (undefined unit)
+* stimID: numeric ID for classifying various event types
+* center : Center timepoint of event (in seconds)
+* duration : Duration of event (in seconds)
