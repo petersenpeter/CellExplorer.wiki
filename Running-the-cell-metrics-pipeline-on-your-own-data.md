@@ -55,7 +55,7 @@ A Matlab structure (spikes), stored in a .mat file: sessionName.spikes.cellinfo.
 * processinginfo: a structure with information about how the spikes structure was generated including the name of the function, version, date and the parameters.
 Further any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike.
 
-The spikes should be saved with the clustered data. The built-in script loadClustering, automatically loads spike data from either the Kilosort/Phy or the Neurosuite format and saves it to a spike structure, and automatically detects spike data saved in the format above if it is located with the clustering data.
+The spikes should be saved with the clustered data. The built-in script loadClustering, automatically loads spike data from either the Kilosort/Phy or the Neurosuite format and saves it to a spike structure, and automatically detects and loads spike data saved in the format above if it is located with the clustering data.
 
 ### Event format
 A Matlab structure (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
