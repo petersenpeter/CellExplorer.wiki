@@ -7,3 +7,4 @@
 * [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
 * [Preferences](https://github.com/petersenpeter/Cell-Explorer/wiki/Preferences)
 * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
+* [Using the Buzsaki lab database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
