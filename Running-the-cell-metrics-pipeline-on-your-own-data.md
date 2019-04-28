@@ -53,7 +53,7 @@ The event format is a Matlab structure with the same name, stored in a .mat file
 
 ### Channel format
 A channel format is a matlab structure with the same name, stored in a .mat file e.g. sessionName.eventName.channelinfo.mat with the following fields:
-* channel: a 1xN vector containing a list of N channel indexes (0-indexed)
-* channelClass: a 1xN cell with classification assigned to each channel (char)
+* channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
+* channelClass: a 1xQ cell with classification assigned to each channel (char)
 * processinginfo: a structure with information about how mat file was generated including the name of the function, version, date and the parameters.
 * detectorinfo: If the channelinfo structure is based on determined events, detectorinfo contains info about how the event was processed.
