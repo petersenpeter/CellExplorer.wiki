@@ -35,7 +35,7 @@ To open multiple sessions together you can run the Cell Explorer in batch mode. 
 As you perform classifications in the Cell Explorer, you may save back to the original cell metrics stored with the sessions defined above.
 
 ## Data format
-The cell metrics are all stored in a cell_metrics structure/file saved with in the folder with the spike sorted. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file. The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the session folder. 
+There is two main directories that the Cell Inspector uses, the basePath and the clusteringPath. The basePath contains the raw data and session level files including .event and .channel files as described below. The basePath should have a sessionName. The clusteringPath contains the spike sorted data, including the cell_metrics and the .spikes data. The cell metrics are all stored in a cell_metrics structure/file. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file. The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the basePath folder.
 
 ### Cell_metrics
 The cell metrics are stored in a cell_metrics structure with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a structure with a field for each metric.
@@ -55,7 +55,7 @@ A Matlab structure (spikes), stored in a .mat file: sessionName.spikes.cellinfo.
 * processinginfo: a structure with information about how the spikes structure was generated including the name of the function, version, date and the parameters.
 Further any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike.
 
-The spikes should be saved with the clustered data. The built-in script loadClustering, automatically loads spike data from either the Kilosort/Phy or the Neurosuite format and saves it to a spike structure, and automatically detects and loads spike data saved in the format above if it is located with the clustering data.
+The spikes should be stored in the ClusteringPath. The built-in script loadClustering, automatically loads spike data from either the Kilosort/Phy or the Neurosuite format and saves it to a spike structure, and automatically detects and loads spike data saved in the format above if it is located with the clusteringPath.
 
 ### Event format
 A Matlab structure (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
@@ -67,9 +67,13 @@ A Matlab structure (eventName), stored in a .mat file: sessionName.eventName.eve
 * duration: Duration of event (in seconds; calculated from timestamps)
 * detectorinfo: info about how the events were detected. 
 
+The events.mat files should be stored in the basePath.
+
 ### Channel format
 A matlab structure (ChannelName), stored in a .mat file: sessionName.ChannelName.channelinfo.mat with the following fields:
 * channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
 * channelClass: a 1xQ cell with classification assigned to each channel (char)
 * processinginfo: a structure with information about how mat file was generated including the name of the function, version, date and the parameters.
 * detectorinfo: If the channelinfo structure is based on determined events, detectorinfo contains info about how the event was processed.
+
+The .channelinfo.mat files should be stored in the basePath.
