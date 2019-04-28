@@ -35,7 +35,7 @@ To visualize multiple sessions together you can run the Cell Explorer in batch m
 As you perform classifications in the Cell Explorer, you may save back to the original cell metrics existing with the sessions defined above.
 
 ## Data format
-The cell metrics are all stored in a cell_metrics structure/file saved with in the folder with the spike sorted. The cell metrics are calculated from the raw sessionName.dat file, a lowpass filtered and downsampled sessionName.lfp file. The spikes, events, and channel specific calculations are all stored in the format specified below. 
+The cell metrics are all stored in a cell_metrics structure/file saved with in the folder with the spike sorted. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file. The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the session folder. 
 
 ### Cell_metrics
 The cell metrics are stored in a cell_metrics structure with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a structure with a field for each metric. 
@@ -55,7 +55,7 @@ The spike format is a Matlab structure with the same name, stored in a .mat file
 * processinginfo: a structure with information about how the spikes structure was generated including the name of the function, version, date and the parameters.
 Further any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike.
 
-The built-in script loadClustering, automatically loads spike data in either the Kilosort/Phy or the Neurosuite format and automatically detects spike data saved in the format above if it is located with the clustering data. 
+The spikes should be saved with the clustered data. The built-in script loadClustering, automatically loads spike data from either the Kilosort/Phy or the Neurosuite format and saves it to a spike structure, and automatically detects spike data saved in the format above if it is located with the clustering data.
 
 ### Event format
 The event format is a Matlab structure with the same name, stored in a .mat file e.g. sessionName.eventName.events.mat with the following fields:
