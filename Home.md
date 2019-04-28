@@ -4,7 +4,7 @@ The Cell Explorer is a Matlab GUI and a standardized pipeline for inspecting and
 
 Wiki sections: 
 * [Installation and introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#installation) (sections below)
-* [Running the cell metrics pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline-on-your-own-data)
+* [Running the cell metrics pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
 * [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
 * [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
 * [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
