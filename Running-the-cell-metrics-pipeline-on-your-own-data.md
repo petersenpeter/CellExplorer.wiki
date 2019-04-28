@@ -38,10 +38,10 @@ As you perform classifications in the Cell Explorer, you may save back to the or
 The cell metrics are all stored in a cell_metrics structure/file saved with in the folder with the spike sorted. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file. The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the session folder. 
 
 ### Cell_metrics
-The cell metrics are stored in a cell_metrics structure with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a structure with a field for each metric. 
+The cell metrics are stored in a cell_metrics structure with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a structure with a field for each metric.
 
 ### Spike format
-The spike format is a Matlab structure with the same name, stored in a .mat file e.g. sessionName.spikes.cellinfo.mat with the following fields:
+A Matlab structure (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat with the following fields:
 * ts: a 1xN cell structure for N units each containing a 1xM vector with M spike events in samples
 * times: a 1xN cell structure for N units each containing a 1xM vector with M spike events in seconds
 * cluID: ID from clustering algorithm
@@ -58,7 +58,7 @@ Further any extra field can be added with info about the units, e.g. the theta p
 The spikes should be saved with the clustered data. The built-in script loadClustering, automatically loads spike data from either the Kilosort/Phy or the Neurosuite format and saves it to a spike structure, and automatically detects spike data saved in the format above if it is located with the clustering data.
 
 ### Event format
-The event format is a Matlab structure with the same name, stored in a .mat file e.g. sessionName.eventName.events.mat with the following fields:
+A Matlab structure (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
 * timestamps: Px2 matrix with intervals for each P event in seconds. 
 * peaks: Event time for the peak of each events in seconds.
 * amplitude: amplitude of the event (undefined unit)
@@ -68,7 +68,7 @@ The event format is a Matlab structure with the same name, stored in a .mat file
 * detectorinfo: info about how the events were detected. 
 
 ### Channel format
-A channel format is a matlab structure with the same name, stored in a .mat file e.g. sessionName.eventName.channelinfo.mat with the following fields:
+A matlab structure (ChannelName), stored in a .mat file: sessionName.ChannelName.channelinfo.mat with the following fields:
 * channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
 * channelClass: a 1xQ cell with classification assigned to each channel (char)
 * processinginfo: a structure with information about how mat file was generated including the name of the function, version, date and the parameters.
