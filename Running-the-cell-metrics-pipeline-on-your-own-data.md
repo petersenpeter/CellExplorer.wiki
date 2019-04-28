@@ -23,6 +23,14 @@ To view the result in the Cell Explorer type:
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
+### Running the Cell Explorer in batch mode
+To visualize multiple sessions together you can run the Cell Explorer in batch mode. Below is an example for running the Cell Explorer on three sessions from the database:
+
+`sessionNames = {'sessionName1','sessionName2','sessionName3'};`
+`cell_metrics = LoadCellMetricBatch('sessions',sessionNames);`
+`cell_metrics = CellExplorer('metrics',cell_metrics);`
+
+As you perform classifications in the Cell Explorer, you may save back to the original cell metrics existing with the sessions defined above.
 
 ### Spike format
 The spike format is a Matlab structure with the same name, stored in a .mat file e.g. sessionName.spikes.cellinfo.mat with the following fields:
