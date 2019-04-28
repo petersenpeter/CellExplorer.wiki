@@ -2,10 +2,16 @@ Once the Cell Explorer has been added to your Matlab Set Path, you should provid
 
 `edit db_credentials`
 
-and provide your credentials
+and provide your credentials:
 
 `bz_database.rest_api.username = 'user';`
 `bz_database.rest_api.password = 'password';`
 
+and 
+You can test the connection by typing: 
 
-To be continued
+`sessionName = 'Peter_MS10_170307_154746_concat';`
+`sessions = db_load_sessions('session',sessionName);`
+`session = sessions{1};`
+
+To be continued...
