@@ -38,7 +38,7 @@ As you perform classifications in the Cell Explorer, you may save back to the or
 There is two main directories that the Cell Inspector uses, the basePath and the clusteringPath. The basePath contains the raw data and session level files including .event and .channel files as described below. The basePath should have a sessionName. The clusteringPath contains the spike sorted data, including the cell_metrics and the .spikes data. The cell metrics are all stored in a cell_metrics structure/file. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file. The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the basePath folder.
 
 ### Cell_metrics
-The cell metrics are stored in a cell_metrics structure with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a structure with a field for each metric.
+The cell metrics are stored in a cell_metrics structure with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a structure with a field for each metric. The cell_metrics contains a field called 'general', which contains information about the session, the clustering data, CCGs, SWR and details about the custom metric plots.
 
 ### Spike format
 A Matlab structure (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat with the following fields:
