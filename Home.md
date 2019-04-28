@@ -9,6 +9,7 @@ Wiki sections:
 * [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
 * [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
 * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
+* [Using the Buzsaki lab database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
 
 ## Installation
 Download the repository and add it to your Matlab setpath. There is a batch dataset included in the subfolder TestData. It allows you to explore the interface and its capabilities. 
