@@ -9,7 +9,6 @@ Standard cell metrics below:
 1. Strain
 1. Genetic line
 1. Spike group: Shank number / spike group. 
-1. Max channel: The channel where the spike has the largest amplitude.
 1. Labels
 
 ## Spike events based metrics
@@ -21,6 +20,7 @@ Standard cell metrics below:
 
 ## Waveform based metrics
 1. Spike waveform. Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.  
+1. Max channel: The channel where the spike has the largest amplitude (1-indexed).
 1. Trough-to-peak latency is defined from the trough to the following peak of the waveform. 
 1. Waveform asymmetry: the ratio between the two positive peaks (peakB-peakA)/(peakA+peakB)
 1. Peak voltage (µV) Defined from the channel with the maximum waveform (highpass filtered). max(waveform)-min(waveform).
