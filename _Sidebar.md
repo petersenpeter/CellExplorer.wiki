@@ -1,4 +1,4 @@
-**Wiki sections**
+## Wiki sections
 * [Wiki home](https://github.com/petersenpeter/Cell-Explorer/wiki)
 * [Installation and introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
 * [Running the cell metrics pipeline on your own data](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline-on-your-own-data)
