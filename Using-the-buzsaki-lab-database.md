@@ -4,9 +4,8 @@ Once the Cell Explorer has been added to your Matlab Set Path, you should provid
 
 and provide your credentials
 
-`bz_database.rest_api.username = 'user';
-
-bz_database.rest_api.password = 'password';`
+`bz_database.rest_api.username = 'user';`
+`bz_database.rest_api.password = 'password';`
 
 
 To be continued
