@@ -28,3 +28,8 @@ The table contains all numeric values for the selected cell and is updated as yo
 **Message log**
 
 At the bottom of the interface, there is a message log showing details about the actions performed. Further information is available in the Matlab terminal when necessary. 
+
+**Autosave**
+
+The Cell Explorer automatically saves your manual curation every 6 classification action (actions include changes to cell-type, deep-superficial assignment and brain region). You can turn this feature off or adjust the autosave-interval in the preferences. The autosave only saves your progress to the workspace and you have to save your changes to the original cell_metrics file through the Cell Explorer interface.
+
