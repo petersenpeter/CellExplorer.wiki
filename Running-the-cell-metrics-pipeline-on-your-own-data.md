@@ -2,15 +2,15 @@
 The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and [the Buzsakilab Github repository: buzcode](https://github.com/buzsakilab/buzcode) for some of the analysis code. The Cell Explorer does not have any dependencies, but the pipeline follow the data standards described below. Please download and install Buzcode before running the Cell explorer metrics pipeline. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters, event histogram and others.
 
 ### Instructions for running the pipeline using the buzsaki lab database
-The Cell explorer pipeline uses/requires a single metadata structure, called session, for handling the metadata. The structure is automatically loaded from the buzsakilab database in you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline from the via the database type:
+The Cell explorer pipeline uses/requires a single metadata structure, called session, for handling the metadata. The structure is automatically loaded from the buzsakilab database if you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline on a session named sessionName using the database type:
 
-`cell_metrics = calc_CellMetrics('session',sessionName);`
+`cell_metrics = calc_CellMetrics('session','sessionName');`
 
 To view the result in the Cell Explorer type:
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
-### Instructions for running the pipeline without the database
+### Instructions for running the pipeline with a session structure
 To run the pipeline without the database you will have to create the session structure. See the example 
 [calc_CellMetrics_sessionStruct](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/calc_CellMetrics_sessionStruct.m) file for how to format this properly.
 To run the pipeline with a session structure type:
@@ -24,7 +24,7 @@ To view the result in the Cell Explorer type:
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
 ### Running the Cell Explorer in batch mode
-To visualize multiple sessions together you can run the Cell Explorer in batch mode. Below is an example for running the Cell Explorer on three sessions from the database:
+To open multiple sessions together you can run the Cell Explorer in batch mode. Below is an example for running the Cell Explorer on three sessions from the database:
 
 `sessionNames = {'sessionName1','sessionName2','sessionName3'};`
 
@@ -32,7 +32,7 @@ To visualize multiple sessions together you can run the Cell Explorer in batch m
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
-As you perform classifications in the Cell Explorer, you may save back to the original cell metrics existing with the sessions defined above.
+As you perform classifications in the Cell Explorer, you may save back to the original cell metrics stored with the sessions defined above.
 
 ## Data format
 The cell metrics are all stored in a cell_metrics structure/file saved with in the folder with the spike sorted. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file. The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the session folder. 
