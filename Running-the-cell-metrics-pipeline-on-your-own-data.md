@@ -34,6 +34,7 @@ To visualize multiple sessions together you can run the Cell Explorer in batch m
 
 As you perform classifications in the Cell Explorer, you may save back to the original cell metrics existing with the sessions defined above.
 
+## Data format
 ### Spike format
 The spike format is a Matlab structure with the same name, stored in a .mat file e.g. sessionName.spikes.cellinfo.mat with the following fields:
 * ts: a 1xN cell structure for N units each containing a 1xM vector with M spike events in samples
