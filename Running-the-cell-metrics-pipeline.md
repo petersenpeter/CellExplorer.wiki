@@ -77,3 +77,19 @@ A matlab structure (ChannelName), stored in a .mat file: sessionName.ChannelName
 * detectorinfo: If the channelinfo structure is based on determined events, detectorinfo contains info about how the event was processed.
 
 The .channelinfo.mat files should be stored in the basePath.
+
+### Session metadata format
+The session Matlab structure contains all necessary metadata to process a recording. It is structured in the group fields below:
+
+* general: 
+* subSessions: 
+* extracellular: 
+* inputs: 
+* brainRegions: 
+* channelTags: 
+* behavioralTracking: 
+* analysisStats: 
+* analysisTags: 
+* spikeSorting: 
+
+To be continued
