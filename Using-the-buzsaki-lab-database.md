@@ -10,7 +10,9 @@ and provide your credentials in the Matlab file:
 You can test the connection by typing: 
 
 `sessionName = 'Peter_MS10_170307_154746_concat';`
+
 `sessions = db_load_sessions('session',sessionName);`
+
 `session = sessions{1};`
 
 To be continued...
