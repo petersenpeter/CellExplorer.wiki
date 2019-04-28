@@ -11,7 +11,7 @@ To view the result in the Cell Explorer type:
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
 ### Instructions for running the pipeline with a session structure
-To run the pipeline without the database you will have to create the session structure. See the example 
+To run the pipeline with session structure, please see this example
 [calc_CellMetrics_sessionStruct](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/calc_CellMetrics_sessionStruct.m) file for how to format this properly.
 To run the pipeline with a session structure type:
 
