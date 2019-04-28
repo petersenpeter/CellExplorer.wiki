@@ -35,6 +35,11 @@ To visualize multiple sessions together you can run the Cell Explorer in batch m
 As you perform classifications in the Cell Explorer, you may save back to the original cell metrics existing with the sessions defined above.
 
 ## Data format
+The cell metrics are all stored in a cell_metrics structure/file saved with in the folder with the spike sorted. The cell metrics are calculated from the raw sessionName.dat file, a lowpass filtered and downsampled sessionName.lfp file. The spikes, events, and channel specific calculations are all stored in the format specified below. 
+
+### Cell_metrics
+The cell metrics are stored in a cell_metrics structure with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a structure with a field for each metric. 
+
 ### Spike format
 The spike format is a Matlab structure with the same name, stored in a .mat file e.g. sessionName.spikes.cellinfo.mat with the following fields:
 * ts: a 1xN cell structure for N units each containing a 1xM vector with M spike events in samples
