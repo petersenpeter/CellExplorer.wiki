@@ -12,7 +12,7 @@ Standard cell metrics below:
 1. Max channel: The channel where the spike has the largest amplitude.
 1. Labels
 
-## Spike based metrics
+## Spike events based metrics
 1. Spike count.
 1. Firing rate (Hz): Spike count normalized by the interval between the first and the last spike.
 1. CV2. 
