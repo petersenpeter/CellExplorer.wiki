@@ -16,4 +16,6 @@ You can test the connection by typing:
 
 `session = sessions{1};`
 
+There are a couple of database example calls in the Matlab script db_example located in the db folder.
+
 To be continued...
