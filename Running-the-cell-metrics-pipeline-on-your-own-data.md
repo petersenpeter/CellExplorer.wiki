@@ -3,19 +3,24 @@ The Cell explorer is built upon the Neurosuite standard and buzcode for some of 
 
 ### Instructions for running the pipeline using the buzsaki lab database
 The Cell explorer pipeline uses/requires a single metadata structure, called session, for handling the metadata. The structure is automatically loaded from the buzsakilab database in you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline from the via the database type:
+
 `cell_metrics = calc_CellMetrics('session',sessionName);`
 
 To view the result in the Cell Explorer type:
+
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
 ### Instructions for running the pipeline without the database
 To run the pipeline without the database you will have to create the session structure. See the example 
 [calc_CellMetrics_sessionStruct](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/calc_CellMetrics_sessionStruct.m) file for how to format this properly.
 To run the pipeline with a session structure type:
+
 `calc_CellMetrics_sessionStruct`
+
 `cell_metrics = calc_CellMetrics('sessionStruct',calc_CellMetrics_sessionStruct);`
 
 To view the result in the Cell Explorer type:
+
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
 
