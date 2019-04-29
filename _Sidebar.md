@@ -2,11 +2,14 @@
 * [Wiki home](https://github.com/petersenpeter/Cell-Explorer/wiki)
   * [Installation](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
   * [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#introduction)
-* [Running the cell metrics pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
+* Cell metrics pipeline
+  * [Running the cell metrics pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
   * [Data formats](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats)
-* [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
-* [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
-* [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
-* [Preferences](https://github.com/petersenpeter/Cell-Explorer/wiki/Preferences)
-* [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
+  * [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
+  * [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
+* GUI
+  * [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
+  * [Preferences](https://github.com/petersenpeter/Cell-Explorer/wiki/Preferences)
+  * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
+  * Loading and visualizing spike and event data
 * [Using the Buzsaki lab database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
