@@ -1,8 +1,8 @@
 ### Requirements
-The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and [the Buzsakilab Github repository: buzcode](https://github.com/buzsakilab/buzcode) for some of the analysis code. The Cell Explorer does not have any dependencies, but the pipeline follow the data standards [decribed in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). Please download and install buzcode before running the Cell Explorer metrics pipeline. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
+The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and [the Buzsakilab Github repository: buzcode](https://github.com/buzsakilab/buzcode) for some of the analysis code. The Cell Explorer does not have any dependencies, but the pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). Please download and install buzcode before running the Cell Explorer metrics pipeline. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
 
 ### Instructions for running the pipeline using the buzsaki lab database
-The Cell Explorer pipeline uses/requires a single metadata structure, called session, for handling the metadata. The structure is automatically loaded from the buzsakilab database if you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline on a session named sessionName using the database type:
+The Cell Explorer pipeline uses/requires a single metadata struct, called session, for handling the metadata. The struct is automatically loaded from the buzsaki lab database if you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline on a session named sessionName using the database type:
 
 `cell_metrics = calc_CellMetrics('session','sessionName');`
 
@@ -10,10 +10,10 @@ To view the result in the Cell Explorer type:
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
-### Instructions for running the pipeline with a session structure
-To run the pipeline with session structure, please see this example
+### Instructions for running the pipeline with a session struct
+To run the pipeline with session struct, please see this example
 [calc_CellMetrics_sessionStruct](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/calc_CellMetrics_sessionStruct.m) file for how to format this properly.
-To run the pipeline with a session structure type:
+To run the pipeline with a session struct type:
 
 `calc_CellMetrics_sessionStruct`
 
@@ -35,15 +35,15 @@ To open multiple sessions together you can run the Cell Explorer in batch mode. 
 As you perform classifications in the Cell Explorer, you may save back to the original cell metrics stored with the sessions defined above. You can perform the batch mode from a list of paths as well.
 
 ## Data formats
-There is two main paths for each session that the Cell Explorer uses, a basePath and a clusteringPath. The basePath contains the raw data and session level files including .events.mat and .channelinfo.mat files as described below. The data in the basePath should follow this naming convention sessionName.*, e.g. sessionName.dat or sessionName.lfp. The clusteringPath contains the spike sorted data, including the cell_metrics and the .spikes.cellinfo.mat data. The cell metrics are all stored in a cell_metrics structure/file. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file (the lfp file is automatically generated in the pipeline if required). The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the basePath folder. The basic metadata about the raw dat should be stored in a sessionName.xml in the [Neurosuite](http://neurosuite.sourceforge.net/information.html) format.
+There is two main paths for each session that the Cell Explorer uses, a basePath and a clusteringPath. The basePath contains the raw data and session level files including .events.mat and .channelinfo.mat files as described below. The data in the basePath should follow this naming convention sessionName.*, e.g. sessionName.dat or sessionName.lfp. The clusteringPath contains the spike sorted data, including the cell_metrics and the .spikes.cellinfo.mat data. The cell metrics are all stored in a cell_metrics struct/file. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file (the lfp file is automatically generated in the pipeline if required). The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the basePath folder. The basic metadata about the raw dat should be stored in a sessionName.xml in the [Neurosuite](http://neurosuite.sourceforge.net/information.html) format.
 
 ### Cell_metrics
-The cell metrics are stored in a cell_metrics structure with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a structure with a field for each metric. The cell_metrics contains a field called 'general', which contains information about the session, the clustering data, CCGs, SWR and details about the custom metric plots.
+The cell metrics are stored in a cell_metrics struct with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a struct with a field for each metric. The cell_metrics contains a field called 'general', which contains information about the session, the clustering data, CCGs, SWR and details about the custom metric plots.
 
 ### Spike format
-A Matlab structure (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat with the following fields:
-* ts: a 1xN cell-structure for N units each containing a 1xM vector with M spike events in samples.
-* times: a 1xN cell-structure for N units each containing a 1xM vector with M spike events in seconds.
+A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat with the following fields:
+* ts: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in samples.
+* times: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in seconds.
 * cluID: a 1xN vector with inherited IDs from the applied clustering algorithm.
 * UID: a 1xN vector with values 1:N.
 * shankID: a 1xN vector containing the corresponding shank/spikegroup each unit (1-indexed).
@@ -52,13 +52,13 @@ A Matlab structure (spikes), stored in a .mat file: sessionName.spikes.cellinfo.
 * total: a 1xN vector with the total number of spikes for each unit.
 * amplitudes: a 1xN vector with spike waveform amplitude in µV.
 * spindices: a Kx2 matrix where the first column contains the K spike times for all units and the second column contains the unit index for each spike. 
-* processinginfo: a structure with information about how the spikes structure was generated including the name of the function, version, date and the parameters.
+* processinginfo: a substruct with information about how the spikes was generated including the name of the function, version, date and the parameters.
 Further any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike.
 
-The processed spike data should be stored in the clusteringPath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script (loadClustering.m), to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes structure. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringPath.
+The processed spike data should be stored in the clusteringPath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script (loadClustering.m), to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringPath.
 
 ### Event format
-A Matlab structure (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
+A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
 * timestamps: Px2 matrix with intervals for the P events in seconds. 
 * peaks: Event time for the peak of each events in seconds (Px1).
 * amplitude: amplitude of the event (undefined unit; Px1).
@@ -70,16 +70,16 @@ A Matlab structure (eventName), stored in a .mat file: sessionName.eventName.eve
 The events.mat files should be stored in the basePath.
 
 ### Channel format
-A matlab structure (ChannelName), stored in a .mat file: sessionName.ChannelName.channelinfo.mat with the following fields:
+A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.channelinfo.mat with the following fields:
 * channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
 * channelClass: a 1xQ cell with classification assigned to each channel (char)
-* processinginfo: a structure with information about how mat file was generated including the name of the function, version, date and the parameters.
-* detectorinfo: If the channelinfo structure is based on determined events, detectorinfo contains info about how the event was processed.
+* processinginfo: a struct with information about how mat file was generated including the name of the function, version, date and the parameters.
+* detectorinfo: If the channelinfo struct is based on determined events, detectorinfo contains info about how the event was processed.
 
 The .channelinfo.mat files should be stored in the basePath.
 
 ### Session metadata format
-The session struct contains all necessary metadata to process a recording. It is structured in the general group-fields with a subset of subfields listed below as well:
+The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of subfields listed below as well:
 
 * general:
   * name
@@ -138,4 +138,4 @@ The session struct contains all necessary metadata to process a recording. It is
   * sortingComplete (boolean)
   * primary (boolean)
 
-To be continued
+To be continued..
