@@ -79,12 +79,42 @@ A matlab structure (ChannelName), stored in a .mat file: sessionName.ChannelName
 The .channelinfo.mat files should be stored in the basePath.
 
 ### Session metadata format
-The session Matlab structure contains all necessary metadata to process a recording. It is structured in the group fields below:
+The session Matlab structure contains all necessary metadata to process a recording. It is structured in the general group-fields with a subset of subfields listed below as well:
 
 * general:
-  * test
+  * name
+  * animal
+  * sex
+  * species
+  * strain
+  * geneticLine
+  * investigator
+  * projects
+  * date
+  * time
+  * location
+  * experimenters
+  * duration
+  * sessionType
+  * notes
 * subSessions: 
+  * name
+  * behavioralParadigm
+  * builtMaze
+  * mazeType
+  * manipulations
+  * duration
 * extracellular: 
+  * equipment
+  * fileFormat
+  * sr
+  * nSamples
+  * probes
+  * 
+  * spikeGroups
+  * 
+  * 
+  * 
 * inputs: 
 * brainRegions: 
 * channelTags: 
