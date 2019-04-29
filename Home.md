@@ -35,4 +35,5 @@ At the bottom of the interface, there is a message log showing details about the
 The Cell Explorer automatically saves your manual curation every 6 classification action (actions include changes to cell-type, deep-superficial assignment and brain region). You can turn this feature off or adjust the autosave-interval in preferences. The autosave only saves your progress to the workspace and you have to save your changes to the original cell_metrics file through the Cell Explorer interface.
 
 **Database**
+
 The Cell Explorer is capable of loading datasets from the Buzsaki lab database. Please setup your crendentials as [described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
