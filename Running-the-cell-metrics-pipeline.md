@@ -82,7 +82,7 @@ The .channelinfo.mat files should be stored in the basePath.
 The session Matlab structure contains all necessary metadata to process a recording. It is structured in the group fields below:
 
 * general:
-   * test
+  * test
 * subSessions: 
 * extracellular: 
 * inputs: 
