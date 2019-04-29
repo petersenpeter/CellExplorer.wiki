@@ -1,6 +1,7 @@
 ## Wiki sections
 * [Wiki home](https://github.com/petersenpeter/Cell-Explorer/wiki)
-  * [Installation and introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
+  * [Installation](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
+  * [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#introduction)
 * [Running the cell metrics pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
   * [Data formats](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats)
 * [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
