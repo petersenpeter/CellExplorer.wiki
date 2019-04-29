@@ -79,7 +79,7 @@ A matlab structure (ChannelName), stored in a .mat file: sessionName.ChannelName
 The .channelinfo.mat files should be stored in the basePath.
 
 ### Session metadata format
-The session Matlab structure contains all necessary metadata to process a recording. It is structured in the general group-fields with a subset of subfields listed below as well:
+The session struct contains all necessary metadata to process a recording. It is structured in the general group-fields with a subset of subfields listed below as well:
 
 * general:
   * name
@@ -108,19 +108,34 @@ The session Matlab structure contains all necessary metadata to process a record
   * equipment
   * fileFormat
   * sr
+  * nChannels
   * nSamples
-  * probes
-  * 
-  * spikeGroups
-  * 
-  * 
-  * 
+  * nSpikeGroups
+  * spikeGroups (struct)
+  * precision
+  * leastSignificantBit
+  * srLFP
 * inputs: 
 * brainRegions: 
+  * regionAcronym (e.g. CA1 or HIP)
+    * brainRegion
+    * channels
+    * spikeGroups
 * channelTags: 
+  * tagName (e.g. Theta, Cortical, Ripple, Bad)
+    * channels
+    * spikeGroups
 * behavioralTracking: 
 * analysisStats: 
 * analysisTags: 
 * spikeSorting: 
+  * method (e.g. Kilosort)
+  * format
+  * relativePath
+  * channels
+  * spikeSorter
+  * notes
+  * sortingComplete (boolean)
+  * primary (boolean)
 
 To be continued
