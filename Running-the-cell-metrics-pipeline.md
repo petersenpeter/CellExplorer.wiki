@@ -55,16 +55,16 @@ A Matlab structure (spikes), stored in a .mat file: sessionName.spikes.cellinfo.
 * processinginfo: a structure with information about how the spikes structure was generated including the name of the function, version, date and the parameters.
 Further any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike.
 
-The spikes should be stored in the clusteringPath. The built-in script loadClustering, automatically loads spike data from either the Kilosort/Phy or the Neurosuite format and saves it to a spike structure, and automatically detects and loads spike data saved in the format above if it is located in the clusteringPath.
+The processed spike data should be stored in the clusteringPath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script (loadClustering.m), to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes structure. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringPath.
 
 ### Event format
 A Matlab structure (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
-* timestamps: Px2 matrix with intervals for each P event in seconds. 
-* peaks: Event time for the peak of each events in seconds.
-* amplitude: amplitude of the event (undefined unit)
-* stimID: numeric ID for classifying various event types
-* center: Center timepoint of event (in seconds; calculated from timestamps)
-* duration: Duration of event (in seconds; calculated from timestamps)
+* timestamps: Px2 matrix with intervals for the P events in seconds. 
+* peaks: Event time for the peak of each events in seconds (Px1).
+* amplitude: amplitude of the event (undefined unit; Px1).
+* stimID: numeric ID for classifying various event types  (Px1).
+* center: Center timepoint of event (in seconds; calculated from timestamps; Px1).
+* duration: Duration of event (in seconds; calculated from timestamps; Px1).
 * detectorinfo: info about how the events were detected. 
 
 The events.mat files should be stored in the basePath.
@@ -81,7 +81,8 @@ The .channelinfo.mat files should be stored in the basePath.
 ### Session metadata format
 The session Matlab structure contains all necessary metadata to process a recording. It is structured in the group fields below:
 
-* general: 
+* general:
+* * test
 * subSessions: 
 * extracellular: 
 * inputs: 
