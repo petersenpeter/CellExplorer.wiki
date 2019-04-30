@@ -3,7 +3,7 @@
 The Cell Explorer is a Matlab GUI and a standardized pipeline for inspecting and classifying spike sorted single units acquired using extracellular electrodes, like silicon probes or tetrodes.
 
 ## Wiki sections
-* [Wiki home](https://github.com/petersenpeter/Cell-Explorer/wiki)
+* [Home](https://github.com/petersenpeter/Cell-Explorer/wiki)
   * [Installation](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
   * [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#introduction)
 * Cell metrics pipeline
