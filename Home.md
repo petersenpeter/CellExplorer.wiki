@@ -16,7 +16,8 @@ The Cell Explorer is a Matlab GUI and a standardized pipeline for inspecting and
   * [Preferences](https://github.com/petersenpeter/Cell-Explorer/wiki/Preferences)
   * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
   * [Loading and visualizing spike and event data](https://github.com/petersenpeter/Cell-Explorer/wiki/Spike-and-event-data)
-* [Using the Buzsaki lab database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
+* Buzsaki lab database
+* [Using the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
 
 ## Installation
 Download the repository and add it to your Matlab setpath. There is a batch dataset included in the subfolder TestData. It allows you to explore the interface and its capabilities. 
