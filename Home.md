@@ -2,13 +2,20 @@
 
 The Cell Explorer is a Matlab GUI and a standardized pipeline for inspecting and classifying spike sorted single units acquired using extracellular electrodes, like silicon probes or tetrodes.
 
-Wiki sections: 
-* [Installation and introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#installation) (sections below)
-* [Running the cell metrics pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
-* [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
-* [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
-* [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
-* [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
+## Wiki sections
+* [Wiki home](https://github.com/petersenpeter/Cell-Explorer/wiki)
+  * [Installation](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
+  * [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#introduction)
+* Cell metrics pipeline
+  * [Running the pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
+  * [Data formats](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats)
+  * [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
+  * [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
+* GUI
+  * [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
+  * [Preferences](https://github.com/petersenpeter/Cell-Explorer/wiki/Preferences)
+  * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
+  * [Loading and visualizing spike and event data](https://github.com/petersenpeter/Cell-Explorer/wiki/Spike-and-event-data)
 * [Using the Buzsaki lab database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
 
 ## Installation
