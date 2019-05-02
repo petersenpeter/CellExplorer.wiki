@@ -2,7 +2,7 @@ Once the Cell Explorer has been added to your Matlab Set Path, you should provid
 
 `edit db_credentials`
 
-and provide your credentials in the Matlab file:
+and replace the two lines below with your credentials in the Matlab file:
 
 `bz_database.rest_api.username = 'user';`
 
