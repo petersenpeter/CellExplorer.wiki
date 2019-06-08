@@ -1,4 +1,4 @@
-**Add db credentials**
+### Add db credentials
 Once the Cell Explorer has been added to your Matlab Set Path, you should provide your credentials in the file db_credentials. In the Matlab terminal type:
 
 `edit db_credentials`
