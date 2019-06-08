@@ -20,6 +20,7 @@ Likewise to link to data located in NYUshare_Peter, provide the relative root pa
 
 This system allows you to define paths that are specific to each system (computer) and separate the system level from the data storage, which could be a local drive hard drive, a centralized network storage, or other storage solutions. 
 
+### Test the connection
 Now you can test the connection by typing: 
 
 `sessionName = 'Peter_MS10_170307_154746_concat';`
