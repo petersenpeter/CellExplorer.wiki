@@ -9,7 +9,7 @@ and replace the two lines below with your buzsakilab.com credentials in the Matl
 
 `bz_database.rest_api.password = 'password';`
 
-Paths are generated from the [repository](https://buzsakilab.com/wp/repositories/) definition from the database. For this the root path for the repositories has to be defined in db_credentials for each computer. E.g. to use the NYUshare_Datasets (i.e. generate a path to a session from the NYU share), you must define the path to this repository, e.g.:
+Paths are generated from the [repository](https://buzsakilab.com/wp/repositories/) definition from the database. For this the root path for the repositories has to be defined in db_credentials. E.g. to use the NYUshare_Datasets (i.e. generate a path to a session from the NYU share), you must define the path to this repository, e.g.:
 
 `bz_database.repositories.NYUshare_Datasets = '/Volumes/buzsakilab/Buzsakilabspace/Datasets';`
 
