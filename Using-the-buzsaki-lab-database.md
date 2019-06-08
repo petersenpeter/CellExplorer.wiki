@@ -1,9 +1,9 @@
 ### Add db credentials
-Once the Cell Explorer has been added to your Matlab Set Path, you should provide your credentials in the file db_credentials. In the Matlab terminal type:
+Once the Cell Explorer has been added to your Matlab Set Path, you should provide your buzsakilab.com credentials in the file db_credentials. In the Matlab terminal type:
 
 `edit db_credentials`
 
-and replace the two lines below with your buzsakilab.com credentials in the Matlab file:
+and replace the two lines below with your credentials in the Matlab file:
 
 `bz_database.rest_api.username = 'user';`
 
