@@ -98,7 +98,7 @@ The session struct contains all necessary metadata to process a recording. It is
   * duration
   * sessionType
   * notes
-* subSessions: 
+* epochs: 
   * name
   * behavioralParadigm
   * builtMaze
