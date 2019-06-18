@@ -61,11 +61,13 @@ The processed spike data should be stored in the clusteringPath. The Cell Inspec
 A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
 * timestamps: Px2 matrix with intervals for the P events in seconds. 
 * peaks: Event time for the peak of each events in seconds (Px1).
-* amplitude: amplitude of the event (undefined unit; Px1).
+* amplitude: amplitude of each event (Px1).
+* amplitudeUnits: specify the units of the amplitude vector.
 * eventID: numeric ID for classifying various event types  (Px1).
 * eventIDlabels: cell array with labels for classifying various event types defined in stimID (cell array, Px1).
-* center: Center time-point of event (in seconds; calculated from timestamps; Px1).
-* duration: Duration of event (in seconds; calculated from timestamps; Px1).
+* eventIDbinary: boolean specifying if eventID should be read as binary values (default: false).
+* center: center time-point of event (in seconds; calculated from timestamps; Px1).
+* duration: duration of event (in seconds; calculated from timestamps; Px1).
 * detectorinfo: info about how the events were detected.
 
 The events.mat files should be stored in the basePath.
