@@ -62,8 +62,8 @@ A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events
 * timestamps: Px2 matrix with intervals for the P events in seconds. 
 * peaks: Event time for the peak of each events in seconds (Px1).
 * amplitude: amplitude of the event (undefined unit; Px1).
-* stimID: numeric ID for classifying various event types  (Px1).
-* stimIDlabels: labels for classifying various event types defined in stimID (Px1).
+* eventID: numeric ID for classifying various event types  (Px1).
+* eventIDlabels: cell array with labels for classifying various event types defined in stimID (cell array, Px1).
 * center: Center time-point of event (in seconds; calculated from timestamps; Px1).
 * duration: Duration of event (in seconds; calculated from timestamps; Px1).
 * detectorinfo: info about how the events were detected.
