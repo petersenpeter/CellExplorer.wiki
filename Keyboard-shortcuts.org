@@ -7,8 +7,8 @@ Keyboard shortcuts allow you to quickly interact with your data in the Cell Expl
 - , : Navigate to previous cell with same class
 - G : Go to a specific cell
 - X : Select cell from plot
-Page Up : Next session in batch (only in batch mode)
-Page Down : Previous session in batch (only in batch mode)
+- Page Up : Next session in batch (only in batch mode)
+- Page Down : Previous session in batch (only in batch mode)
 - Numpad0   : Navigate to first cell
 - Numpad1-9 : Navigate to next cell with that numeric class
 
