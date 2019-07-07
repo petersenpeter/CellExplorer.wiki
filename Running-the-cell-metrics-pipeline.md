@@ -34,7 +34,7 @@ To open multiple sessions together you can run the Cell Explorer in batch mode. 
 
 As you perform classifications in the Cell Explorer, you may save back to the original cell metrics stored with the sessions defined above. You can perform the batch mode from a list of paths as well.
 
-## Data formats
+## Data structure and format
 There is two main paths for each session that the Cell Explorer uses, a basePath and a clusteringPath. The basePath contains the raw data and session level files including .events.mat and .channelinfo.mat files as described below. The data in the basePath should follow this naming convention sessionName.*, e.g. sessionName.dat or sessionName.lfp. The clusteringPath contains the spike sorted data, including the cell_metrics and the .spikes.cellinfo.mat data. The cell metrics are all stored in a cell_metrics struct/file. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file (the lfp file is automatically generated in the pipeline if required). The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the basePath folder. The basic metadata about the raw dat should be stored in a sessionName.xml in the [Neurosuite](http://neurosuite.sourceforge.net/information.html) format.
 
 ### Cell_metrics
