@@ -53,13 +53,14 @@ A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat
 * amplitudes: a 1xN vector with spike waveform amplitude in µV.
 * spindices: a Kx2 matrix where the first column contains the K spike times for all units and the second column contains the unit index for each spike. 
 * processinginfo: a substruct with information about how the spikes was generated including the name of the function, version, date and the parameters.
+
 Further any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike.
 
-The processed spike data should be stored in the clusteringPath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script (loadClustering.m), to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringPath.
+The processed spike data should be stored in the clusteringPath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script loadSpikes.m, to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringPath.
 
 ### Events format
 A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
-* timestamps: Px2 matrix with intervals for the P events in seconds. 
+* timestamps: Px2 matrix with intervals for the P events in seconds.
 * peaks: Event time for the peak of each events in seconds (Px1).
 * amplitude: amplitude of each event (Px1).
 * amplitudeUnits: specify the units of the amplitude vector.
