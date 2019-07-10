@@ -71,7 +71,22 @@ A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events
 * duration: duration of event (in seconds; calculated from timestamps; Px1).
 * detectorinfo: info about how the events were detected.
 
-The events.mat files should be stored in the basePath.
+The *.events.mat files should be stored in the basePath.
+
+### Manipulation format
+A Matlab struct (manipulationName), stored in a .mat file: sessionName.eventName.manipulation.mat with the following fields:
+* timestamps: Px2 matrix with intervals for the P events in seconds.
+* peaks: Event time for the peak of each events in seconds (Px1).
+* amplitude: amplitude of each event (Px1).
+* amplitudeUnits: specify the units of the amplitude vector.
+* eventID: numeric ID for classifying various event types  (Px1).
+* eventIDlabels: cell array with labels for classifying various event types defined in stimID (cell array, Px1).
+* eventIDbinary: boolean specifying if eventID should be read as binary values (default: false).
+* center: center time-point of event (in seconds; calculated from timestamps; Px1).
+* duration: duration of event (in seconds; calculated from timestamps; Px1).
+* detectorinfo: info about how the events were detected.
+
+The *.manipulation.mat files should be stored in the basePath.
 
 ### Channel format
 A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.channelinfo.mat with the following fields:
@@ -80,7 +95,7 @@ A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.ch
 * processinginfo: a struct with information about how mat file was generated including the name of the function, version, date and the parameters.
 * detectorinfo: If the channelinfo struct is based on determined events, detectorinfo contains info about how the event was processed.
 
-The .channelinfo.mat files should be stored in the basePath.
+The *.channelinfo.mat files should be stored in the basePath.
 
 ### Session metadata format
 The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of subfields listed below as well:
