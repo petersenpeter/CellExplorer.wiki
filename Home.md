@@ -20,10 +20,10 @@ The Cell Explorer is a Matlab GUI and a standardized pipeline for inspecting and
   * [Using the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
 
 ## Installation
-Download the repository and add it to your Matlab setpath. There is a batch dataset included in the subfolder TestData. It allows you to explore the interface and its capabilities. 
+Download the repository and add it to your Matlab setpath. There is a example batch-dataset included in the subfolder TestData, which allows you to explore the interface and its capabilities.
 
 ## Running the Cell Explorer
-To run the data ('cell_metrics_batch.mat'), load the mat-file into Matlab and type:
+To run the test data load the mat-file, 'cell_metrics_batch.mat', into Matlab and type:
 
 `CellExplorer('metrics',cell_metrics).`
 
