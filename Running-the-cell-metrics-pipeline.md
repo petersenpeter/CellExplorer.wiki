@@ -115,7 +115,7 @@ Any other field can be added to the struct containing time serie data. The *.tim
 The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of subfields listed below as well:
 
 * general:
-  * name
+  * name 
   * animal
   * sex
   * species
