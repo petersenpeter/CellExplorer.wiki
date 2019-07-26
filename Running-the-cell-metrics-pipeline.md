@@ -57,11 +57,10 @@ A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat
 Further any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike.
 
 ### firing rate maps
-A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat with the following fields:
-* ts: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in samples.
-* times: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in seconds.
-* cluID: a 1xN vector with inherited IDs from the applied clustering algorithm.
-* UID: a 1xN vector with values 1:N.
+A Matlab struct (ratemap) containing firing rat maps, stored in a .mat file: sessionName.ratemap.firingRateMap.mat with the following fields:
+* map: a 1xN cell-struct for N units each containing a KxL matrix, where K corresponds to the bin count and L to the number of states. States can be trials, manipulatio states, left-right states... 
+* x_bins: a 1xK vector with K bin values used to generate the firing rate map.
+* state_labels: a 1xL vector with char labels describing the states.
 
 The processed spike data should be stored in the clusteringPath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script loadSpikes.m, to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringPath.
 
@@ -80,7 +79,7 @@ A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events
 
 The *.events.mat files should be stored in the basePath.
 
-### Manipulation
+### Manipulations
 A Matlab struct (manipulationName), stored in a .mat file: sessionName.eventName.manipulation.mat with the following fields:
 * timestamps: Px2 matrix with intervals for the P events in seconds.
 * peaks: Event time for the peak of each events in seconds (Px1).
@@ -95,7 +94,7 @@ A Matlab struct (manipulationName), stored in a .mat file: sessionName.eventName
 
 The *.manipulation.mat files should be stored in the basePath.
 
-### Channel
+### Channels
 A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.channelinfo.mat with the following fields:
 * channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
 * channelClass: a 1xQ cell with classification assigned to each channel (char)
@@ -103,6 +102,14 @@ A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.ch
 * detectorinfo: If the channelinfo struct is based on determined events, detectorinfo contains info about how the event was processed.
 
 The *.channelinfo.mat files should be stored in the basePath.
+
+### Time series
+A matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieName.timeseries.mat with the following fields:
+* channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
+* channelClass: a 1xQ cell with classification assigned to each channel (char)
+* processinginfo: a struct with information about how mat file was generated including the name of the function, version, date and the parameters.
+
+The *.timeseries.mat files should be stored in the basePath.
 
 ### Session metadata
 The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of subfields listed below as well:
