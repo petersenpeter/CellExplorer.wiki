@@ -37,10 +37,10 @@ As you perform classifications in the Cell Explorer, you may save back to the or
 ## Data structure and format
 There is two main paths for each session that the Cell Explorer uses, a basePath and a clusteringPath. The basePath contains the raw data and session level files including .events.mat and .channelinfo.mat files as described below. The data in the basePath should follow this naming convention sessionName.*, e.g. sessionName.dat or sessionName.lfp. The clusteringPath contains the spike sorted data, including the cell_metrics and the .spikes.cellinfo.mat data. The cell metrics are all stored in a cell_metrics struct/file. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file (the lfp file is automatically generated in the pipeline if required). The spikes, events, and channel specific calculations are all stored in the format specified below. The necessary metadata is stored in a session.mat file located in the basePath folder. The basic metadata about the raw dat should be stored in a sessionName.xml in the [Neurosuite](http://neurosuite.sourceforge.net/information.html) format.
 
-### Cell_metrics
-The cell metrics are stored in a cell_metrics struct with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a struct with a field for each metric. The cell_metrics contains a field called 'general', which contains information about the session, the clustering data, CCGs, SWR and details about the custom metric plots.
+### Cell metrics
+The cell metrics are stored in a cell_metrics struct with the [standard fields described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). It is a struct with a field for each metric. The cell_metrics contains a field called 'general', which contains information about the session, the clustering data, CCGs, SWR and details about the custom metric plots. Mat file follows standard convention: sessionName.cell_metrics.cellinfo.mat.
 
-### Spike format
+### Spikes
 A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat with the following fields:
 * ts: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in samples.
 * times: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in seconds.
@@ -56,9 +56,16 @@ A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat
 
 Further any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike.
 
+### firing rate maps
+A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat with the following fields:
+* ts: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in samples.
+* times: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in seconds.
+* cluID: a 1xN vector with inherited IDs from the applied clustering algorithm.
+* UID: a 1xN vector with values 1:N.
+
 The processed spike data should be stored in the clusteringPath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script loadSpikes.m, to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringPath.
 
-### Events format
+### Events
 A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
 * timestamps: Px2 matrix with intervals for the P events in seconds.
 * peaks: Event time for the peak of each events in seconds (Px1).
@@ -73,7 +80,7 @@ A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events
 
 The *.events.mat files should be stored in the basePath.
 
-### Manipulation format
+### Manipulation
 A Matlab struct (manipulationName), stored in a .mat file: sessionName.eventName.manipulation.mat with the following fields:
 * timestamps: Px2 matrix with intervals for the P events in seconds.
 * peaks: Event time for the peak of each events in seconds (Px1).
@@ -88,7 +95,7 @@ A Matlab struct (manipulationName), stored in a .mat file: sessionName.eventName
 
 The *.manipulation.mat files should be stored in the basePath.
 
-### Channel format
+### Channel
 A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.channelinfo.mat with the following fields:
 * channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
 * channelClass: a 1xQ cell with classification assigned to each channel (char)
@@ -97,7 +104,7 @@ A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.ch
 
 The *.channelinfo.mat files should be stored in the basePath.
 
-### Session metadata format
+### Session metadata
 The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of subfields listed below as well:
 
 * general:
