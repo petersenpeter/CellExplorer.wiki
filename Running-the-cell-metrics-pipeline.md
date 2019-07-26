@@ -106,10 +106,10 @@ The *.channelinfo.mat files should be stored in the basePath.
 ### Time series
 A matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieName.timeseries.mat with the following fields:
 * channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
-* channelClass: a 1xQ cell with classification assigned to each channel (char)
+* timestamps: a 1xQ cell with classification assigned to each channel (char)
 * processinginfo: a struct with information about how mat file was generated including the name of the function, version, date and the parameters.
 
-The *.timeseries.mat files should be stored in the basePath.
+Any other field can be added to the struct containing time serie data. The *.timeseries.mat files should be stored in the basePath.
 
 ### Session metadata
 The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of subfields listed below as well:
