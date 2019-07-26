@@ -112,25 +112,25 @@ A matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieNam
 Any other field can be added to the struct containing time serie data. The *.timeseries.mat files should be stored in the basePath.
 
 ### Session metadata
-The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of subfields listed below as well:
+The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of the subfields listed below as well:
 
 * general:
-  * name 
-  * animal
-  * sex
-  * species
-  * strain
-  * geneticLine
-  * investigator
-  * projects
-  * date
-  * time
-  * location
-  * experimenters
-  * duration
-  * sessionType
-  * notes
-* epochs: 
+  * name : name of session
+  * animal : name of animal
+  * sex : sex of animal
+  * species : species of animal
+  * strain : strain of animal
+  * geneticLine : 
+  * investigator : investigator of the session
+  * projects : projects the session belong to
+  * date : date the session was recorded
+  * time : start time of the session
+  * location : location where the session took place
+  * experimenters : who performed the experiments
+  * duration : the total duration of the session (seconds)
+  * sessionType : type of session (chronic/acute)
+  * notes : any notes
+* epochs:
   * name
   * behavioralParadigm
   * builtMaze
@@ -138,16 +138,16 @@ The session struct contains all necessary metadata to process a recording. It is
   * manipulations
   * duration
 * extracellular: 
-  * equipment
-  * fileFormat
-  * sr
-  * nChannels
-  * nSamples
-  * nSpikeGroups
-  * spikeGroups (struct)
-  * precision
-  * leastSignificantBit
-  * srLFP
+  * equipment : hardware used to aquire the data
+  * fileFormat : format of the raw data
+  * sr : sample rate
+  * nChannels : number of channels
+  * nSamples : number of samples
+  * nSpikeGroups : number of spike groups
+  * spikeGroups (struct) : struct with definition of spike groups (0-indexed)
+  * precision : e.g. signed int16.
+  * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
+  * srLFP : sample rate of the LFP file
 * inputs: 
 * brainRegions: 
   * regionAcronym (e.g. CA1 or HIP)
@@ -156,19 +156,19 @@ The session struct contains all necessary metadata to process a recording. It is
     * spikeGroups
 * channelTags: 
   * tagName (e.g. Theta, Cortical, Ripple, Bad)
-    * channels
-    * spikeGroups
+    * channels : list of channels (1-indexed)
+    * spikeGroups : list of spike groups (1-indexed)
 * behavioralTracking: 
 * analysisStats: 
 * analysisTags: 
 * spikeSorting: 
   * method (e.g. Kilosort)
-  * format
-  * relativePath
-  * channels
-  * spikeSorter
+  * format  : Phy, KiloSort, KlustaViewer, Klustakwik, ...
+  * relativePath : relative to base/sessionpath
+  * channels : list of channels selected.
+  * spikeSorter : Person performed the manual spike sorting
   * notes
   * sortingComplete (boolean)
-  * primary (boolean)
+  * primary (boolean) : if more than one spike sorting exist, one output should be assigned to be primary.
 
 To be continued..
