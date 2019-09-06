@@ -47,7 +47,9 @@ The Cell Explorer automatically saves your manual curation every 6 classificatio
 The Cell Explorer is capable of loading datasets from and writing to the Buzsaki lab database. Please setup your credentials as [described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
 
 ### How to cite
-Please use below DOI for citing the Cell Explorer in your research and publication.
+Please use below DOI for citing the Cell Explorer in your research and publications:
+
+The Cell Explorer is a Matlab GUI and a standardized pipeline for inspecting and classifying single cells. By Peter Petersen and György Buzsáki. 2019.
 
 <a href="https://zenodo.org/badge/latestdoi/152647739"><img src="https://zenodo.org/badge/152647739.svg" alt="DOI"></a>
 
