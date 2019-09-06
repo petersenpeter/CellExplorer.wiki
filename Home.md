@@ -28,7 +28,7 @@ To run the test data load the mat-file, 'cell_metrics_batch.mat', into Matlab an
 `CellExplorer('metrics',cell_metrics).`
 
 ## Introduction
-The GUI has 4-9 plots, where the top row is dedicated to population level displays and below are customizable plots for the selected cell. Further there is a table with metrics for the selected cell and [interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels) on both sides. The left side is focused on the custom population-level plot and the right side has the remaining elements for navigation, classification and customization of the interface. There are a number of [keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts) allowing for easier navigation and interaction with your data. In the Cell Explorer, the list of keyboard shortcuts can be viewed by pressing 'H'.
+The GUI has 4-9 plots, where the top row is dedicated to population level displays and below are customizable plots for individual cells. Further there is a table with metrics for the selected cell and [interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels) on both sides. The left side is focused on the custom population-level plot and the right side has the remaining elements for navigation, classification and customization of the interface. There are a number of [keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts) allowing for easier navigation and interaction with your data. In the Cell Explorer, the list of keyboard shortcuts can be viewed by pressing 'H'. Further there is an extensible top menu with options.
 
 **Metrics table**
 
@@ -36,7 +36,7 @@ The table contains all numeric values for the selected cell and is updated as yo
 
 **Message log**
 
-At the bottom of the interface, there is a message log showing details about the actions performed. Further information is available in the Matlab terminal when necessary. 
+At the bottom of the interface, there is a message log showing details about the actions performed.
 
 **Autosave**
 
