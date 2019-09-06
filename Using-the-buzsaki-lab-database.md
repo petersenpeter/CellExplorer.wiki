@@ -1,5 +1,5 @@
 ## Preparation for using the Buzsaki lab database
-To use the [Buzsaki lab database](https://buzsakilab.com/wp/database/) with the Cell Explorer, there is a couple of necessary steps you have to do in Matlab. 
+To use the [Buzsaki lab database](https://buzsakilab.com/wp/database/) with the Cell Explorer, there is a couple of necessary steps you have to do in Matlab.
 
 ### Add your db credentials
 Once the Cell Explorer has been added to your Matlab Set Path, you should provide your buzsakilab.com credentials in the file db_credentials. In the Matlab terminal type:
