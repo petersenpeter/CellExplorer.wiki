@@ -46,8 +46,7 @@ Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscie
 
 ### ACG & CCG based metrics
 * Theta modulation index is defined by the difference between the theta modulation trough (mean of autocorrelogram bins 50-70 ms) and the theta modulation peak (mean of autocorrelogram bins 100-140ms) over their sum. Autocorrelogram fits with time constants are fitted with a double-exponential equation ( fit = c*exp(-x/τ_decay)-d*exp(-x/τ_rise) )
-* Synaptic effect
-* Theta modulation index 
+* synapticEffect: Synaptic effect
 * ACG tau rise (ms)
 * ACG tau decay (ms)
 * ACG tau bursts (ms)
@@ -55,28 +54,29 @@ Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscie
 * ACG fit R-square
 * Burst index (Royer 2012)
 * Burst index doublets
-* Synaptic ingoing connections count
-* Synaptic outgoing connections count
+* synapticConnectionsIn:  Synaptic ingoing connections count
+* synapticConnectionsOut: Synaptic outgoing connections count
 
 ### Sharp wave ripple metrics
-* Ripple modulation index (How strongly the cell is modulation by ripples)
-* Ripple peak delay: Calculated from a ripple triggered average. The delay between the ripple peak and the peak response of the ripple triggered average response.
-* Deep-Superficial [Unknown, Cortical, Superficial, Deep].
-* Deep Superficial depth (in um).
+* ripples_modulationIndex: strength of ripple modulation of the firing rate)
+* ripples_modulationPeakResponseTime: Ripple peak delay. Calculated from a ripple triggered average. The delay between the ripple peak and the peak response of the ripple triggered average response.
+* deepSuperficial: Deep-Superficial region assignment [Unknown, Cortical, Superficial, Deep].
+* deepSuperficialDistance: Deep Superficial depth relative to the reversal of the sharp wave. (in um).
 
 ### Theta oscillation metrics
-* Theta phase peak
-* Theta phase trough
-* Theta entrainment
+* thetaPhasePeak: Theta phase peak
+* thetaPhaseTrough: Theta phase trough
+* thetaEntrainment: Theta entrainment
+* thetaModulationIndex: Theta modulation index. determined from the ACG.
 
 ### Spatial metrics
 The spatial metrics are all based on average firing rate map.
-* Spatial coverage index: Defined from the inverse cumulative distribution, where bins are sorted by decreasing rate. The 75 percentile point defines the spatial coverage by the fraction of bins below and above the point  [(defined by Royer et al., NN 2012)](http://www.buzsakilab.com/content/PDFs/Royer2012.pdf)
-* Spatial Gini coefficient: Defined as the [Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) of the firing rate map.
-* Spatial Coherence: Defined by the degree of correlation between the firing rate map and a hollow convolution with the same map (reference?)
-* Spatial peak firing rate (Hz): Defined as the peak rate from the firing rate map.
-* Place cell (binary, measure by Mizuseki metrics)
-* Place fields count. Defined as the number of intervals along the firing rate map that fullfills a number of spatial criteria: minimum rate of 2Hz and above 10% of the maximum firing rate bin and minimum of 4 connecting bins. The cell further has to have a spatial coherence greater than 0.6 (Mizuseki et al ?).
+* spatialCoverageIndex: Spatial coverage index. Defined from the inverse cumulative distribution, where bins are sorted by decreasing rate. The 75 percentile point defines the spatial coverage by the fraction of bins below and above the point  [(defined by Royer et al., NN 2012)](http://www.buzsakilab.com/content/PDFs/Royer2012.pdf)
+* spatialGiniCoeff: Spatial Gini coefficient. Defined as the [Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) of the firing rate map.
+* spatialCoherence: Spatial Coherence. Defined by the degree of correlation between the firing rate map and a hollow convolution with the same map (reference?)
+* spatialPeakRate: Spatial peak firing rate (Hz). Defined as the peak rate from the firing rate map.
+* placeFieldsCount: Number of place fields. Defined as the number of intervals along the firing rate map that fullfills a number of spatial criteria: minimum rate of 2Hz and above 10% of the maximum firing rate bin and minimum of 4 connecting bins. The cell further has to have a spatial coherence greater than 0.6 (Mizuseki et al ?).
+* placeCell: Place cell (binary, determined from the Mizuseki spatial metrics)
 
 ### Other metrics
 * Promoter
