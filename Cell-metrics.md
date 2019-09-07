@@ -10,7 +10,7 @@ The Cell Explorer used a single Matlab struct for handling all cell metrics call
 * responseCurves: response curves.
 
 # Standard metrics
-## General
+### General metrics
 * putativeCellType: Putative cell type
 * brainRegion: Brain region acronyms from [Allan institute Brain atlas](http://atlas.brain-map.org/atlas?atlas=1).
 * animal: Unique name of animal.
@@ -21,14 +21,14 @@ The Cell Explorer used a single Matlab struct for handling all cell metrics call
 * spikeGroup: Spike group: Shank number / spike group. 
 * labels: Custom labels.
 
-## Spike events based metrics
+### Spike events based metrics
 * spikeCount: Spike count of the cell from the entire session.
 * firingRate: Firing rate in Hz: Spike count normalized by the interval between the first and the last spike.
 * cv2: Coefficient of variation (CV2), https://www.ncbi.nlm.nih.gov/pubmed/8734581. 
 * refractoryPeriodViolation: Refractory period violation (‰): Fraction of ISIs less than 2ms.
 * burstIndex_Mizuseki2012 Burst index: Fraction of spikes with a neighboring ISI < 6ms as defined in [Mizuseki et al. Hippocampus 2012](http://www.buzsakilab.com/content/PDFs/Mizuseki2012.pdf).
 
-## Waveform based metrics
+### Waveform based metrics
 * waveforms: Spike waveform struct with below fields
 ** filt: Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.
 * raw: Average raw spike waveform from channel with max amplitude. 
@@ -39,12 +39,12 @@ The Cell Explorer used a single Matlab struct for handling all cell metrics call
 * Waveform asymmetry: the ratio between the two positive peaks (peakB-peakA)/(peakA+peakB)
 * peakVoltage: Peak voltage (µV) Defined from the channel with the maximum waveform (highpass filtered). max(waveform)-min(waveform).
 
-## PCA feature based metrics
+### PCA feature based metrics
 Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscience. 2005.](https://www.ncbi.nlm.nih.gov/pubmed/15680687)
 * isolationDistance: Isolation distance.
 * lRatio: L-ratio.
 
-## ACG & CCG based metrics
+### ACG & CCG based metrics
 * Theta modulation index is defined by the difference between the theta modulation trough (mean of autocorrelogram bins 50-70 ms) and the theta modulation peak (mean of autocorrelogram bins 100-140ms) over their sum. Autocorrelogram fits with time constants are fitted with a double-exponential equation ( fit = c*exp(-x/τ_decay)-d*exp(-x/τ_rise) )
 * Synaptic effect
 * Theta modulation index 
@@ -58,18 +58,18 @@ Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscie
 * Synaptic ingoing connections count
 * Synaptic outgoing connections count
 
-## Sharp wave ripple metrics
+### Sharp wave ripple metrics
 * Ripple modulation index (How strongly the cell is modulation by ripples)
 * Ripple peak delay: Calculated from a ripple triggered average. The delay between the ripple peak and the peak response of the ripple triggered average response.
 * Deep-Superficial [Unknown, Cortical, Superficial, Deep].
 * Deep Superficial depth (in um).
 
-## Theta oscillation metrics
+### Theta oscillation metrics
 * Theta phase peak
 * Theta phase trough
 * Theta entrainment
 
-## Spatial metrics
+### Spatial metrics
 The spatial metrics are all based on average firing rate map.
 * Spatial coverage index: Defined from the inverse cumulative distribution, where bins are sorted by decreasing rate. The 75 percentile point defines the spatial coverage by the fraction of bins below and above the point  [(defined by Royer et al., NN 2012)](http://www.buzsakilab.com/content/PDFs/Royer2012.pdf)
 * Spatial Gini coefficient: Defined as the [Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) of the firing rate map.
@@ -78,5 +78,5 @@ The spatial metrics are all based on average firing rate map.
 * Place cell (binary, measure by Mizuseki metrics)
 * Place fields count. Defined as the number of intervals along the firing rate map that fullfills a number of spatial criteria: minimum rate of 2Hz and above 10% of the maximum firing rate bin and minimum of 4 connecting bins. The cell further has to have a spatial coherence greater than 0.6 (Mizuseki et al ?).
 
-## Other metrics
+### Other metrics
 * Promoter
