@@ -1,25 +1,25 @@
 Standard cell metrics below:
 
 ## General
-1. Putative cell type
-1. Brain region: [Allan institute Brain atlas acronyms](http://atlas.brain-map.org/atlas?atlas=1).
-1. Animal: Unique name of animal.
-1. Sex [Male, Female, Unknown].
-1. Species
-1. Strain
-1. Genetic line
-1. Spike group: Shank number / spike group. 
-1. Labels
+1. [putativeCellType] Putative cell type
+1. [brainRegion] Brain region acronyms from [Allan institute Brain atlas](http://atlas.brain-map.org/atlas?atlas=1).
+1. [animal] Unique name of animal.
+1. [sex] Sex of the animal [Male, Female, Unknown]
+1. [species] Animal species [Rat, Mouse,...]
+1. [strain] Animal strain [Long Evans, C57B1/6,...]
+1. [geneticLine] Genetic line of the animal
+1. [spikeGroup] Spike group: Shank number / spike group. 
+1. [labels] Custom labels.
 
 ## Spike events based metrics
-1. Spike count.
-1. Firing rate (Hz): Spike count normalized by the interval between the first and the last spike.
-1. CV2. 
-1. Refractory period violation (‰): Fraction of ISI less than 2ms.
-1. Burst index (Mizuseki 2012): Fraction of spikes with a neighboring ISI < 6ms as defined in [Mizuseki et al. Hippocampus 2012](http://www.buzsakilab.com/content/PDFs/Mizuseki2012.pdf).
+1. [spikeCount]Spike count of the cell from the entire session.
+1. [firingRate] Firing rate in Hz: Spike count normalized by the interval between the first and the last spike.
+1. [cv2] Coefficient of variation (CV2), https://www.ncbi.nlm.nih.gov/pubmed/8734581. 
+1. [refractoryPeriodViolation] Refractory period violation (‰): Fraction of ISIs less than 2ms.
+1. [burstIndex_Mizuseki2012] Burst index: Fraction of spikes with a neighboring ISI < 6ms as defined in [Mizuseki et al. Hippocampus 2012](http://www.buzsakilab.com/content/PDFs/Mizuseki2012.pdf).
 
 ## Waveform based metrics
-1. Spike waveform. Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.  
+1. [waveforms] Spike waveform. Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.  
 1. Max channel: The channel where the spike has the largest amplitude (1-indexed).
 1. Trough-to-peak latency is defined from the trough to the following peak of the waveform. 
 1. Waveform asymmetry: the ratio between the two positive peaks (peakB-peakA)/(peakA+peakB)
