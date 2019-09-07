@@ -20,11 +20,12 @@ Standard cell metrics below:
 
 ## Waveform based metrics
 1. [.waveforms] Spike waveform struct with below fields
-+[.filt] Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.
-+[.raw] Average raw spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.
-+[.time] Time vector for average raw spike waveform from channel with max amplitude.
-1. Max channel: The channel where the spike has the largest amplitude (1-indexed).
-1. Trough-to-peak latency is defined from the trough to the following peak of the waveform. 
+* [.filt] Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.
+*[.raw] Average raw spike waveform from channel with max amplitude. 
+*[.time] Time vector for average raw spike waveform from channel with max amplitude.
+1. [maxWaveformCh] Max channel zero-indexed: The channel where the spike has the largest amplitude.
+1. [maxWaveformCh1] Max channel one-indexed: The channel where the spike has the largest amplitude.
+1. [troughToPeak] Trough-to-peak latency is defined from the trough to the following peak of the waveform. 
 1. Waveform asymmetry: the ratio between the two positive peaks (peakB-peakA)/(peakA+peakB)
 1. Peak voltage (µV) Defined from the channel with the maximum waveform (highpass filtered). max(waveform)-min(waveform).
 1. Trough to peak latency (ms). 
