@@ -1,9 +1,13 @@
 The Cell Explorer used a single Matlab struct for handling all cell metrics called 'cell_metrics'. The 'cell_metrics' struct consists of three types of fields for handling different types of data: double, cells and structs. Each field type must be defined for all cells in the session (1xnCells). Single numeric values are saved to numeric fields with double precision, and character/string fields are saved in char cells and struct fields handles other types of metrics. Time series data like waveforms and session parameters are stored in standard struct fields:
-* general: 
-* acg: 
-* acg: 
-* acg: 
-* acg: 
+* general: basename, basepath, clusteringpath, cellCount, ccg, processinginfo. The general fields also contains a list of timestamps for timeseries metrics. 
+* acg: wide, narrow, log10.
+* isi: log10.
+* waveforms: contains the average waveforms of the cells (raw and filtered).
+* events: 
+* firingRateMaps: 
+* manipulations: 
+* putativeConnections: 
+* responseCurves: 
 
 
 ## General
