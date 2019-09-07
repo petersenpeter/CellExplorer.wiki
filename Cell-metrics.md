@@ -1,35 +1,39 @@
-Standard cell metrics below:
+The Cell Explorer used a single Matlab struct for handling all cell metrics called 'cell_metrics'. The 'cell_metrics' struct consists of three types of fields for handling different types of data: double, cells and structs. Each field type must be defined for all cells in the session (1xnCells). Single numeric values are saved to numeric fields with double precision, and character/string fields are saved in char cells and struct fields handles other types of metrics. Time series data like waveforms and session parameters are stored in standard struct fields:
+* general: 
+* acg: 
+* acg: 
+* acg: 
+* acg: 
+
 
 ## General
-1. [.putativeCellType] Putative cell type
-1. [.brainRegion] Brain region acronyms from [Allan institute Brain atlas](http://atlas.brain-map.org/atlas?atlas=1).
-1. [.animal] Unique name of animal.
-1. [.sex] Sex of the animal [Male, Female, Unknown]
-1. [.species] Animal species [Rat, Mouse,...]
-1. [.strain] Animal strain [Long Evans, C57B1/6,...]
-1. [.geneticLine] Genetic line of the animal
-1. [.spikeGroup] Spike group: Shank number / spike group. 
-1. [.labels] Custom labels.
+* putativeCellType: Putative cell type
+* brainRegion: Brain region acronyms from [Allan institute Brain atlas](http://atlas.brain-map.org/atlas?atlas=1).
+* animal: Unique name of animal.
+* sex: Sex of the animal [Male, Female, Unknown]
+* species: Animal species [Rat, Mouse,...]
+* strain: Animal strain [Long Evans, C57B1/6,...]
+* geneticLine: Genetic line of the animal
+* spikeGroup: Spike group: Shank number / spike group. 
+* labels: Custom labels.
 
 ## Spike events based metrics
-1. [.spikeCount]Spike count of the cell from the entire session.
-1. [.firingRate] Firing rate in Hz: Spike count normalized by the interval between the first and the last spike.
-1. [.cv2] Coefficient of variation (CV2), https://www.ncbi.nlm.nih.gov/pubmed/8734581. 
-1. [.refractoryPeriodViolation] Refractory period violation (‰): Fraction of ISIs less than 2ms.
-1. [.burstIndex_Mizuseki2012] Burst index: Fraction of spikes with a neighboring ISI < 6ms as defined in [Mizuseki et al. Hippocampus 2012](http://www.buzsakilab.com/content/PDFs/Mizuseki2012.pdf).
+* spikeCount: Spike count of the cell from the entire session.
+* firingRate: Firing rate in Hz: Spike count normalized by the interval between the first and the last spike.
+* cv2: Coefficient of variation (CV2), https://www.ncbi.nlm.nih.gov/pubmed/8734581. 
+* refractoryPeriodViolation: Refractory period violation (‰): Fraction of ISIs less than 2ms.
+* burstIndex_Mizuseki2012 Burst index: Fraction of spikes with a neighboring ISI < 6ms as defined in [Mizuseki et al. Hippocampus 2012](http://www.buzsakilab.com/content/PDFs/Mizuseki2012.pdf).
 
 ## Waveform based metrics
-1. [.waveforms] Spike waveform struct with below fields
-* [.filt] Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.
-*[.raw] Average raw spike waveform from channel with max amplitude. 
-*[.time] Time vector for average raw spike waveform from channel with max amplitude.
-1. [maxWaveformCh] Max channel zero-indexed: The channel where the spike has the largest amplitude.
-1. [maxWaveformCh1] Max channel one-indexed: The channel where the spike has the largest amplitude.
-1. [troughToPeak] Trough-to-peak latency is defined from the trough to the following peak of the waveform. 
-1. Waveform asymmetry: the ratio between the two positive peaks (peakB-peakA)/(peakA+peakB)
-1. Peak voltage (µV) Defined from the channel with the maximum waveform (highpass filtered). max(waveform)-min(waveform).
-1. Trough to peak latency (ms). 
-1. peakBA ratio
+* waveforms: Spike waveform struct with below fields
+** filt: Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.
+* raw: Average raw spike waveform from channel with max amplitude. 
+* time: Time vector for average raw spike waveform from channel with max amplitude.
+* maxWaveformCh: Max channel zero-indexed: The channel where the spike has the largest amplitude.
+* maxWaveformCh1: Max channel one-indexed: The channel where the spike has the largest amplitude.
+* troughToPeak: Trough-to-peak latency is defined from the trough to the following peak of the waveform. 
+* Waveform asymmetry: the ratio between the two positive peaks (peakB-peakA)/(peakA+peakB)
+* peakVoltage: Peak voltage (µV) Defined from the channel with the maximum waveform (highpass filtered). max(waveform)-min(waveform).
 
 ## PCA feature based metrics
 Isolation distance and L-ratio as defined by [Schmitzer-Torbert et al. Neuroscience. 2005.](https://www.ncbi.nlm.nih.gov/pubmed/15680687)
