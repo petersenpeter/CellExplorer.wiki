@@ -9,7 +9,7 @@ The Cell Explorer used a single Matlab struct for handling all cell metrics call
 * manipulations: manipulations time series.
 * responseCurves: response curves.
 
-# Standard metrics
+## Standard metrics
 ### General metrics
 * putativeCellType: Putative cell type
 * brainRegion: Brain region acronyms from [Allan institute Brain atlas](http://atlas.brain-map.org/atlas?atlas=1).
