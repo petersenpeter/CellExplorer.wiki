@@ -1,5 +1,7 @@
-### Requirements
-The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and the [Buzsaki lab Github repository: buzcode](https://github.com/buzsakilab/buzcode) for some of the analysis code. The Cell Explorer has no dependencies, but the pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). Please download and install buzcode before running the Cell Explorer metrics pipeline. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
+### Requirements for the pipeline
+* [Matlab toolbox: curvefit ](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr)
+* [Buzsaki lab Github repository: buzcode](https://github.com/buzsakilab/buzcode)
+The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and the [Buzsaki lab Github repository: buzcode](https://github.com/buzsakilab/buzcode) for some of the analysis code. The Cell Explorer GUI has no dependencies, but the pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). Please download and install buzcode and the Matlab toolbox curvefit, before running the pipeline for the first time. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
 
 ### Instructions for running the pipeline using the buzsaki lab database
 The Cell Explorer pipeline uses a single Matlab struct, called session, for handling metadata. The struct is automatically loaded from the buzsaki lab database if you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline on a session named sessionName using the database type:
@@ -11,13 +13,13 @@ To view the result in the Cell Explorer type:
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
 ### Instructions for running the pipeline with a session struct
-To run the pipeline with session struct, please see this example
-[calc_CellMetrics_sessionStruct](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/calc_CellMetrics_sessionStruct.m) file for how to format this properly.
+To run the pipeline from a session struct, please see this example
+[sessionTemplate](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly.
 To run the pipeline with a session struct type:
 
 `calc_CellMetrics_sessionStruct`
 
-`cell_metrics = calc_CellMetrics('sessionStruct',calc_CellMetrics_sessionStruct);`
+`cell_metrics = calc_CellMetrics('sessionStruct', sessionTemplate);`
 
 To view the result in the Cell Explorer type:
 
