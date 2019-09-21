@@ -12,7 +12,7 @@ To view the result in the Cell Explorer type:
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
-### Instructions for running the pipeline with a session struct
+### Instructions for running the pipeline with a session struct / local path
 To run the pipeline from a session struct, please see this example
 [sessionTemplate](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly.
 To run the pipeline with a session struct type:
