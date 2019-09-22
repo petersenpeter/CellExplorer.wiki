@@ -49,7 +49,7 @@ The Cell Explorer is capable of loading datasets from and writing to the Buzsaki
 ### How to cite
 Please use below DOI for citing the Cell Explorer in your research and publications:
 
-The Cell Explorer is a Matlab GUI and a standardized pipeline for inspecting and classifying single cells. By Peter C. Petersen and György Buzsáki. 2019.
+The Cell Explorer: a Matlab GUI and a standardized pipeline for inspecting and classifying single cells. By Peter C. Petersen and György Buzsáki. 2019.
 
 <a href="https://zenodo.org/badge/latestdoi/152647739"><img src="https://zenodo.org/badge/152647739.svg" alt="DOI"></a>
 
