@@ -10,17 +10,21 @@ Please download and install Buzcode and the Matlab toolbox Curvefit, before runn
 ### Instructions for running the pipeline with a session struct / local path
 To run the pipeline from a session struct, please see this example
 [sessionTemplate](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly.
-To run the pipeline with a session struct type:
+To run the pipeline from the Matlab Command Window from a session struct type:
 
-`calc_CellMetrics_sessionStruct`
+`cell_metrics = calc_CellMetrics('sessionStruct', session);`
+
+You can also run it directly from a basepath and generate the session struct directly:
 
 `cell_metrics = calc_CellMetrics('sessionStruct', sessionTemplate);`
+
+When calling the pipeline with the sessionTemplate as an input, a GUI will be shown allowing you to edit the metadata both for the input parameters and the session struct.
 
 To view the result in the Cell Explorer type:
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
-### Instructions for running the pipeline using the buzsaki lab database
+### Instructions for running the pipeline using the Buzsaki lab database
 The Cell Explorer pipeline uses a single Matlab struct, called session, for handling metadata. The struct is automatically loaded from the buzsaki lab database if you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline on a session named sessionName using the database type:
 
 `cell_metrics = calc_CellMetrics('session','sessionName');`
@@ -28,7 +32,6 @@ The Cell Explorer pipeline uses a single Matlab struct, called session, for hand
 To view the result in the Cell Explorer type:
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
-
 
 ### Running the Cell Explorer in batch mode
 To open multiple sessions together you can run the Cell Explorer in batch mode. Below is an example for running the Cell Explorer on three sessions from the database:
