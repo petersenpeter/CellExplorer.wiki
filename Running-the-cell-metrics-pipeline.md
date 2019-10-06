@@ -1,7 +1,7 @@
 ### Requirements for the pipeline
 The Cell Explorer GUI has no dependencies, but the pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code.
 
-Dependencies
+**Dependencies**
 * [Buzsaki lab Github repository: buzcode](https://github.com/buzsakilab/buzcode)
 * [Matlab toolbox: curvefit ](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr)
 
