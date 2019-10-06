@@ -7,15 +7,6 @@ The Cell Explorer GUI has no dependencies, but the pipeline follows the data sta
 
 Please download and install Buzcode and the Matlab toolbox Curvefit, before running the pipeline for the first time. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
 
-### Instructions for running the pipeline using the buzsaki lab database
-The Cell Explorer pipeline uses a single Matlab struct, called session, for handling metadata. The struct is automatically loaded from the buzsaki lab database if you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline on a session named sessionName using the database type:
-
-`cell_metrics = calc_CellMetrics('session','sessionName');`
-
-To view the result in the Cell Explorer type:
-
-`cell_metrics = CellExplorer('metrics',cell_metrics);`
-
 ### Instructions for running the pipeline with a session struct / local path
 To run the pipeline from a session struct, please see this example
 [sessionTemplate](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly.
@@ -28,6 +19,16 @@ To run the pipeline with a session struct type:
 To view the result in the Cell Explorer type:
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
+
+### Instructions for running the pipeline using the buzsaki lab database
+The Cell Explorer pipeline uses a single Matlab struct, called session, for handling metadata. The struct is automatically loaded from the buzsaki lab database if you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline on a session named sessionName using the database type:
+
+`cell_metrics = calc_CellMetrics('session','sessionName');`
+
+To view the result in the Cell Explorer type:
+
+`cell_metrics = CellExplorer('metrics',cell_metrics);`
+
 
 ### Running the Cell Explorer in batch mode
 To open multiple sessions together you can run the Cell Explorer in batch mode. Below is an example for running the Cell Explorer on three sessions from the database:
