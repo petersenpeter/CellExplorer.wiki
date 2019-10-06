@@ -2,8 +2,8 @@
 The Cell Explorer GUI has no dependencies, but the pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code.
 
 Dependencies
-* [Matlab toolbox: curvefit ](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr)
 * [Buzsaki lab Github repository: buzcode](https://github.com/buzsakilab/buzcode)
+* [Matlab toolbox: curvefit ](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr)
 
 Please download and install buzcode and the Matlab toolbox curvefit, before running the pipeline for the first time. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
 
