@@ -36,4 +36,4 @@ This will create a Matlab structure in your workspace containing metadata for th
 
 There are a couple of database example calls in the Matlab script db_example.m located in the db folder.
 
-To be continued...
+You can learn more about the data structure and format [here](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-structure-and-format).
