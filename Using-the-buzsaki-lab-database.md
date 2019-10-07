@@ -2,7 +2,7 @@
 To use the [Buzsaki lab database](https://buzsakilab.com/wp/database/) with the Cell Explorer, there is a couple of necessary steps you have to do in Matlab.
 
 ### Add your db credentials
-Once the Cell Explorer has been added to your Matlab Set Path, you should provide your buzsakilab.com credentials in the file db_credentials. In the Matlab terminal type:
+Once the Cell Explorer has been added to your Matlab Set Path, you should provide your buzsakilab.com credentials in the file db_credentials. In the Matlab Command Window type:
 
 `edit db_credentials.m`
 
@@ -13,7 +13,7 @@ credentials.username = 'user';`
 credentials.password = 'password';`
 
 ### Define system paths to data repositories
-Paths are generated from the [repository](https://buzsakilab.com/wp/repositories/) definition in the database. Here you need to define the root path for each repository in db_local_repositories.m. E.g. to use the NYUshare_Datasets (i.e. load a session located on the NYU share), you must define the path to this repository, e.g.:
+Paths are generated from the [repository](https://buzsakilab.com/wp/repositories/) definition in the database. Here you need to define the root path for each repository in db_local_repositories.m. To use the NYUshare_Datasets (load a session located on the NYU share), you must define the path to this repository, e.g.:
 
 `repositories.NYUshare_Datasets = '/Volumes/buzsakilab/Buzsakilabspace/Datasets';`
 
@@ -21,10 +21,10 @@ Likewise to link to data located in NYUshare_Peter, provide the relative root pa
 
 `repositories.NYUshare_Peter = '/Volumes/buzsakilab/peterp03/IntanData';`
 
-This system allows you to define paths that are specific to each computer-system and separate the system from the data storage, which could be a local drive hard drive, a centralized network storage, or other storage solutions. 
+This system allows you to define paths that are specific for each computer-system and separate the access from the data storage, which can be a local drive hard drive, a centralized network storage, or other storage solutions.
 
 ### Test the db connection in Matlab
-Now you can test the connection by typing: 
+Now you can test the connection by typing:
 
 `sessionName = 'Peter_MS10_170307_154746_concat';`
 
