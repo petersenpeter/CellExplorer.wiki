@@ -2,8 +2,8 @@
 * [Dependencies for the pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#dependencies-for-the-pipeline)
 * [Instructions for running the pipeline with a session struct / local path](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#instructions-for-running-the-pipeline-with-a-session-struct--local-path)
 * [Instructions for running the pipeline with a session struct / local path](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#instructions-for-running-the-pipeline-using-the-buzsaki-lab-database)
-* [Running the Cell Explorer in batch mode](temp)
-* [Data structure and format](temp)
+* [Running the Cell Explorer in batch mode](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#running-the-cell-explorer-in-batch-mode)
+* [Data structure and format](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-structure-and-format)
 
 ### Dependencies for the pipeline
 The Cell Explorer GUI has no dependencies, but the pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code.
