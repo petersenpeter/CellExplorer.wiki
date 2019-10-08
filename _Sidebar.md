@@ -8,7 +8,7 @@
   * [Data structure and format](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-structure-and-format)
   * [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
   * [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
-* GUI
+* Cell Explorer GUI
   * [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
   * [Preferences](https://github.com/petersenpeter/Cell-Explorer/wiki/Preferences)
   * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
