@@ -133,11 +133,6 @@ The session struct contains all necessary metadata to process a recording. It is
 
 * general:
   * name : name of session
-  * animal : name of animal
-  * sex : sex of animal
-  * species : species of animal
-  * strain : strain of animal
-  * geneticLine : 
   * investigator : investigator of the session
   * projects : projects the session belong to
   * date : date the session was recorded
@@ -147,6 +142,12 @@ The session struct contains all necessary metadata to process a recording. It is
   * duration : the total duration of the session (seconds)
   * sessionType : type of session (chronic/acute)
   * notes : any notes
+* animal:
+  * name : name of animal
+  * sex : sex of animal
+  * species : species of animal
+  * strain : strain of animal
+  * geneticLine : genetic line of animal
 * epochs:
   * name
   * behavioralParadigm
