@@ -166,7 +166,6 @@ The session struct contains all necessary metadata to process a recording. It is
   * precision : e.g. signed int16.
   * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
   * srLFP : sample rate of the LFP file
-* inputs: 
 * brainRegions: 
   * regionAcronym : e.g. CA1 or HIP, Allen institute Atlas
     * brainRegion
