@@ -168,7 +168,7 @@ The session struct contains all necessary metadata to process a recording. It is
   * srLFP : sample rate of the LFP file
 * inputs: 
 * brainRegions: 
-  * regionAcronym (e.g. CA1 or HIP)
+  * regionAcronym : e.g. CA1 or HIP, Allen institute Atlas
     * brainRegion
     * channels
     * spikeGroups
@@ -177,16 +177,26 @@ The session struct contains all necessary metadata to process a recording. It is
     * channels : list of channels (1-indexed)
     * spikeGroups : list of spike groups (1-indexed)
 * behavioralTracking: 
+  * equipment
+  * filenames 
+  * framerate
+  * notes
+* inputs: 
+  * inputTag : unique name, e.g. temperature, stimPulses,OptitrackTTL
+    * equipment
+    * inputType : adc, aux, dat, dig ...
+    * channels : list of channels (1-indexed)
+    * description
 * analysisStats: 
 * analysisTags: 
 * spikeSorting: 
-  * method (e.g. Kilosort)
-  * format  : Phy, KiloSort, KlustaViewer, Klustakwik, ...
+  * method : e.g. Kilosort
+  * format : Phy, KiloSort, KlustaViewer, Klustakwik, ...
   * relativePath : relative to base/sessionpath
   * channels : list of channels selected.
   * spikeSorter : Person performed the manual spike sorting
   * notes
-  * sortingComplete (boolean)
+  * sortingComplete (boolean) : if manual curation has been performed
   * primary (boolean) : if more than one spike sorting exist, one output should be assigned to be primary.
 
 To be continued..
