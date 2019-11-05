@@ -126,10 +126,10 @@ A matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieNam
 * timestamps: a 1xQ cell with classification assigned to each channel (char)
 * processinginfo: a struct with information about how mat file was generated including the name of the function, version, date and the parameters.
 
-Any other field can be added to the struct containing time serie data. The *.timeseries.mat files should be stored in the basePath.
+Any other field can be added to the struct containing time series data. The *.timeseries.mat files should be stored in the basePath.
 
 ### Session metadata
-The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of the subfields listed below as well:
+The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of the sub-fields listed below as well:
 
 * general:
   * name : name of session
@@ -168,17 +168,17 @@ The session struct contains all necessary metadata to process a recording. It is
   * srLFP : sample rate of the LFP file
 * brainRegions: 
   * regionAcronym : e.g. CA1 or HIP, Allen institute Atlas
-    * brainRegion
-    * channels
-    * spikeGroups
+    * brainRegion 
+    * channels : list of channels
+    * spikeGroups : list of spike groups
 * channelTags: 
   * tagName (e.g. Theta, Cortical, Ripple, Bad)
     * channels : list of channels (1-indexed)
     * spikeGroups : list of spike groups (1-indexed)
 * behavioralTracking: 
-  * equipment
-  * filenames 
-  * framerate
+  * equipment : hardware used to acquire the data
+  * filenames : file names containing the tracking
+  * framerate : frame rate of the tracking
   * notes
 * inputs: 
   * inputTag : unique name, e.g. temperature, stimPulses,OptitrackTTL
@@ -195,14 +195,14 @@ The session struct contains all necessary metadata to process a recording. It is
   * channels : list of channels selected.
   * spikeSorter : Person performed the manual spike sorting
   * notes
-  * sortingComplete (boolean) : if manual curation has been performed
-  * primary (boolean) : if more than one spike sorting exist, one output should be assigned to be primary.
+  * cellMetrics : (boolean) if the cell metrics has been run
+  * manuallyCurated : (boolean) if manual curation has been performed
 * timeseries: 
   * fileName : file name
   * type : adc, aux, dat, dig ...
-  * precision : e.g. signed int16.
+  * precision : e.g. int16
   * nChannels : number of channels
-  * sr = 20000 : sample rate
+  * sr : sample rate
   * nSamples : number of samples
   * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
   * equipment : hardware used to acquire the data
