@@ -156,7 +156,7 @@ The session struct contains all necessary metadata to process a recording. It is
   * manipulations
   * duration
 * extracellular: 
-  * equipment : hardware used to aquire the data
+  * equipment : hardware used to acquire the data
   * fileFormat : format of the raw data
   * sr : sample rate
   * nChannels : number of channels
@@ -182,7 +182,7 @@ The session struct contains all necessary metadata to process a recording. It is
   * notes
 * inputs: 
   * inputTag : unique name, e.g. temperature, stimPulses,OptitrackTTL
-    * equipment
+    * equipment : hardware used to acquire the data
     * inputType : adc, aux, dat, dig ...
     * channels : list of channels (1-indexed)
     * description
@@ -197,5 +197,14 @@ The session struct contains all necessary metadata to process a recording. It is
   * notes
   * sortingComplete (boolean) : if manual curation has been performed
   * primary (boolean) : if more than one spike sorting exist, one output should be assigned to be primary.
+* timeseries: 
+  * fileName : file name
+  * type : adc, aux, dat, dig ...
+  * precision : e.g. signed int16.
+  * nChannels : number of channels
+  * sr = 20000 : sample rate
+  * nSamples : number of samples
+  * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
+  * equipment : hardware used to acquire the data
 
 To be continued..
