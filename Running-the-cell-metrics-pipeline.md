@@ -154,7 +154,8 @@ The session struct contains all necessary metadata to process a recording. It is
   * builtMaze
   * mazeType
   * manipulations
-  * duration
+  * startTime
+  * stopTime
 * extracellular: 
   * equipment : hardware used to acquire the data
   * fileFormat : format of the raw data
