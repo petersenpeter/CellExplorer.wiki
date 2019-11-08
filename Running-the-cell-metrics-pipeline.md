@@ -19,13 +19,13 @@ To run the pipeline from a session struct, please see this example
 [sessionTemplate](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly.
 To run the pipeline from the Matlab Command Window from a session struct type:
 
-`cell_metrics = calc_CellMetrics('sessionStruct', session);`
+`cell_metrics = calc_CellMetrics('session', session);`
 
 You can also run it directly from a basepath and generate the session struct directly:
 
-`cell_metrics = calc_CellMetrics('sessionStruct', sessionTemplate);`
+`cell_metrics = calc_CellMetrics;`
 
-When calling the pipeline with the sessionTemplate as an input, a GUI will be shown allowing you to edit the metadata both for the input parameters and the session struct.
+When calling the pipeline with the sessionTemplate, a GUI will be shown allowing you to edit the metadata both for the input parameters and the session struct. 
 
 To view the result in the Cell Explorer type:
 
@@ -199,13 +199,13 @@ The session struct contains all necessary metadata to process a recording. It is
   * cellMetrics : (boolean) if the cell metrics has been run
   * manuallyCurated : (boolean) if manual curation has been performed
 * timeseries: 
-  * fileName : file name
-  * type : adc, aux, dat, dig ...
-  * precision : e.g. int16
-  * nChannels : number of channels
-  * sr : sample rate
-  * nSamples : number of samples
-  * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
-  * equipment : hardware used to acquire the data
+  * typeTag : unique type (adc, aux, dat, dig ...)
+    * fileName : file name
+    * precision : e.g. int16
+    * nChannels : number of channels
+    * sr : sample rate
+    * nSamples : number of samples
+    * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
+    * equipment : hardware used to acquire the data
 
 To be continued..
