@@ -23,7 +23,7 @@ Likewise to link to data located in NYUshare_Peter, provide the relative root pa
 
 This system allows you to define paths that are specific for each computer-system and separate the access from the data storage, which can be a local drive hard drive, a centralized network storage, or other storage solutions.
 
-### Test the db connection in Matlab
+### Test db connection
 Now you can test the connection by typing:
 
 `sessionName = 'Peter_MS10_170307_154746_concat';`
