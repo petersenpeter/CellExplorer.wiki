@@ -1,5 +1,5 @@
 ## Preparation for using the Buzsaki lab database
-To use the [Buzsaki lab database](https://buzsakilab.com/wp/database/) with the Cell Explorer, there is a couple of necessary steps you have to do in Matlab.
+To use the [Buzsaki lab database](https://buzsakilab.com/wp/database/) with the Cell Explorer, there are two necessary steps you have to do in Matlab: add your credentials and define the repository paths.
 
 ### Add your db credentials
 Once the Cell Explorer has been added to your Matlab Set Path, you should provide your buzsakilab.com credentials in the file db_credentials. In the Matlab Command Window type:
@@ -12,7 +12,7 @@ credentials.username = 'user';`
 
 credentials.password = 'password';`
 
-### Define system paths to data repositories
+### Define paths to data repositories
 Paths are generated from the [repository](https://buzsakilab.com/wp/repositories/) definition in the database. Here you need to define the root path for each repository in db_local_repositories.m. To use the NYUshare_Datasets (load a session located on the NYU share), you must define the path to this repository, e.g.:
 
 `repositories.NYUshare_Datasets = '/Volumes/buzsakilab/Buzsakilabspace/Datasets';`
