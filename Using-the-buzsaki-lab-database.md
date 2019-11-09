@@ -28,7 +28,7 @@ Now you can test the connection by typing:
 
 `sessionName = 'Peter_MS10_170307_154746_concat';`
 
-`sessions = db_load_sessions('session',sessionName);`
+`sessions = db_load_sessions('sessionName',sessionName);`
 
 `session = sessions{1};`
 
