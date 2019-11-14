@@ -162,6 +162,8 @@ The session struct contains all necessary metadata to process a recording. It is
   * sr : sample rate
   * nChannels : number of channels
   * nSamples : number of samples
+  * nElectrodeGroups : number of electrode groups
+  * electrodeGroups (struct) : struct with definition of electrode groups (0-indexed)
   * nSpikeGroups : number of spike groups
   * spikeGroups (struct) : struct with definition of spike groups (0-indexed)
   * precision : e.g. signed int16.
