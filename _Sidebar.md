@@ -19,5 +19,5 @@
 
 * Buzsaki lab database
   * [Using the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
-  * [Loading session from the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Use-public-data-as-reference)
+  * [Loading sessions from the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Use-public-data-as-reference)
   * [Use our public data as reference](https://github.com/petersenpeter/Cell-Explorer/wiki/Use-public-data-as-reference)
