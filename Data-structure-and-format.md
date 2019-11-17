@@ -155,5 +155,3 @@ The session struct contains all necessary metadata to process a recording. It is
     * nSamples : number of samples
     * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
     * equipment : hardware used to acquire the data
-
-To be continued..
