@@ -155,3 +155,5 @@ The session struct contains all necessary metadata to process a session. It is s
     * nSamples : number of samples
     * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
     * equipment : hardware used to acquire the data
+
+The basename.session.mat files should be stored in the basePath.
