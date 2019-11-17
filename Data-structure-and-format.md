@@ -25,7 +25,7 @@ A Matlab struct (ratemap) containing firing rat maps, stored in a .mat file: ses
 * x_bins: a 1xK vector with K bin values used to generate the firing rate map.
 * state_labels: a 1xL vector with char labels describing the states.
 
-The processed spike data should be stored in the clusteringPath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script loadSpikes.m, to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringPath.
+The processed spike data should be stored in the clusteringpath. The Cell Inspector's pipeline (calc_CellMetrics.m) used the general script loadSpikes.m, to automatically load spike data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. It detects and loads spike data saved in the spikes format automatically if it is located in the clusteringpath.
 
 ### Events
 A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events.mat with the following fields:
@@ -40,7 +40,7 @@ A Matlab struct (eventName), stored in a .mat file: sessionName.eventName.events
 * duration: duration of event (in seconds; calculated from timestamps; Px1).
 * detectorinfo: info about how the events were detected.
 
-The *.events.mat files should be stored in the basePath.
+The *.events.mat files should be stored in the basepath.
 
 ### Manipulations
 A Matlab struct (manipulationName), stored in a .mat file: sessionName.eventName.manipulation.mat with the following fields:
@@ -55,7 +55,7 @@ A Matlab struct (manipulationName), stored in a .mat file: sessionName.eventName
 * duration: duration of event (in seconds; calculated from timestamps; Px1).
 * detectorinfo: info about how the events were detected.
 
-The *.manipulation.mat files should be stored in the basePath.
+The *.manipulation.mat files should be stored in the basepath.
 
 ### Channels
 A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.channelinfo.mat with the following fields:
@@ -64,7 +64,7 @@ A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.ch
 * processinginfo: a struct with information about how mat file was generated including the name of the function, version, date and the parameters.
 * detectorinfo: If the channelinfo struct is based on determined events, detectorinfo contains info about how the event was processed.
 
-The *.channelinfo.mat files should be stored in the basePath.
+The *.channelinfo.mat files should be stored in the basepath.
 
 ### Time series
 A Matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieName.timeseries.mat with the following fields:
@@ -72,7 +72,7 @@ A Matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieNam
 * timestamps: a 1xQ cell with classification assigned to each channel (char)
 * processinginfo: a struct with information about how mat file was generated including the name of the function, version, date and the parameters.
 
-Any other field can be added to the struct containing time series data. The *.timeseries.mat files should be stored in the basePath.
+Any other field can be added to the struct containing time series data. The *.timeseries.mat files should be stored in the basepath.
 
 ### Session metadata
 A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The session struct contains all session-level metadata. It is structured by data types as defined below:
@@ -156,4 +156,4 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
     * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
     * equipment : hardware used to acquire the data
 
-The sessionName.session.mat files should be stored in the basePath. The session struct can be generated using the [sessionTemplate.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) and visualized with the [gui_session.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/gui_session.m).
+The sessionName.session.mat files should be stored in the basepath. The session struct can be generated using the [sessionTemplate.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) and visualized with the [gui_session.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/gui_session.m).
