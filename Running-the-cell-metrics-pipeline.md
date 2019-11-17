@@ -6,15 +6,17 @@
 * [Data structure and format](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-structure-and-format)
 
 ### Dependencies for the pipeline
-The Cell Explorer GUI has no dependencies, but the pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code.
+The Cell Explorer GUI and pipeline have no outside dependencies except the Matlab toolbox curvefit (that and three required toolboxes are included in the repository in the folder toolboxes). The pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code.
 
-**Dependencies**
-* [Buzsaki lab Github repository: Buzcode](https://github.com/buzsakilab/buzcode)
-* [Matlab toolbox: Curvefit ](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr)
+**Dependencies (all included)**
+* [Curvefit Matlab Toolbox](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr)
+* [JSONLab Matlab Toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab-a-toolbox-to-encode-decode-json-files)
+* [UMAP Matlab Toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap)
+* [IoSR Matlab Toolbox](https://github.com/IoSR-Surrey/MatlabToolbox)
 
-Please download and install Buzcode and the Matlab toolbox Curvefit, before running the pipeline for the first time. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
+Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
 
-### Instructions for running the pipeline with a session struct / local path
+### Instructions for running the pipeline from a data path
 To run the pipeline from a session struct, please see this example
 [sessionTemplate](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly.
 To run the pipeline from the Matlab Command Window from a session struct type:
@@ -32,9 +34,9 @@ To view the result in the Cell Explorer type:
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
 ### Instructions for running the pipeline using the Buzsaki lab database
-The Cell Explorer pipeline uses a single Matlab struct, called session, for handling metadata. The struct is automatically loaded from the buzsaki lab database if you are running the pipeline with the database, and is located in the session folder once a session has been processed. To run the pipeline on a session named sessionName using the database type:
+The Cell Explorer pipeline uses a single Matlab struct for handling metadata. The struct is automatically loaded from the buzsaki lab database if you are running the pipeline with the database, and is located in the base path once a session has been processed. To run the pipeline on a session named 'PetersSession' using the database type:
 
-`cell_metrics = calc_CellMetrics('session','sessionName');`
+`cell_metrics = calc_CellMetrics('sessionName','PetersSession');`
 
 To view the result in the Cell Explorer type:
 
