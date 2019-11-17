@@ -21,10 +21,10 @@ The Cell Explorer is a Matlab GUI and a standardized pipeline for inspecting and
   * [Using the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
 
 ## Installation
-Download the repository and add it to your Matlab setpath. There is a example batch-dataset included in the subfolder TestData, which allows you to explore the interface and its capabilities. The pipeline has two dependencies (Matlab curvefit toolbox and Buzcode). Please visit [this page](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline) for further details.
+Download the repository and add it to your Matlab setpath. There is an example dataset included in the subfolder exampleData, which allows you to explore the interface and its capabilities. The pipeline has two toolboxes as dependencies. Please visit [this page](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline) for further details on installation.
 
 ## Running the Cell Explorer
-To run the test data load the mat-file, 'cell_metrics_batch.mat', into Matlab and type:
+To run the example data, load the mat-file 'cell_metrics_batch.mat' into Matlab and type:
 
 `CellExplorer('metrics',cell_metrics).`
 
@@ -45,7 +45,7 @@ The Cell Explorer automatically saves your manual curation every 6 classificatio
 
 **Database capabilities**
 
-The Cell Explorer is capable of loading datasets from and writing to the Buzsaki lab database. Please setup your credentials as [described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
+The Cell Explorer is capable of loading datasets from and writing to the Buzsaki lab database. Please setup your credentials and local paths as [described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
 
 ### How to cite
 Please use below DOI for citing the Cell Explorer in your research and publications:
