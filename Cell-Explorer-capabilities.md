@@ -1,0 +1,3 @@
+The Cell Explorer is a graphical user interface that allow you to quickly explore your data on a single cell level.
+
+To be continue...
