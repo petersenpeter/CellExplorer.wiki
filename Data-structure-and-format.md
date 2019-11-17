@@ -75,7 +75,7 @@ A matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieNam
 Any other field can be added to the struct containing time series data. The *.timeseries.mat files should be stored in the basePath.
 
 ### Session metadata
-The session struct contains all necessary metadata to process a recording. It is structured into group-fields with a subset of the sub-fields listed below as well:
+The session struct contains all necessary metadata to process a session. It is structured by data types as defined below. The session struct can be generated using the sessionTemplate.m and visualized with the gui_session.m.
 
 * general:
   * name : name of session
