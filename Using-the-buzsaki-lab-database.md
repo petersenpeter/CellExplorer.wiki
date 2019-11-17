@@ -34,4 +34,4 @@ Now you can test the connection by typing:
 
 This will create a Matlab structure in your workspace containing metadata for that session grouped by types. If this works, you are good to go. You can learn more about the data structure and format [here](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-structure-and-format).
 
-There are a couple of database example calls in the Matlab script db_example.m located in the db folder.
+There are a couple of database example calls in the Matlab script [db_example.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/db/db_example.m) located in the db folder.
