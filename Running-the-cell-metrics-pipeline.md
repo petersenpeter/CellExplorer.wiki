@@ -3,7 +3,6 @@
 * [Instructions for running the pipeline with a session struct / local path](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#instructions-for-running-the-pipeline-with-a-session-struct--local-path)
 * [Instructions for running the pipeline using the Buzsaki lab database](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#instructions-for-running-the-pipeline-using-the-buzsaki-lab-database)
 * [Running the Cell Explorer in batch mode](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#running-the-cell-explorer-in-batch-mode)
-* [Data structure and format](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-structure-and-format)
 
 ### Dependencies for the pipeline
 The Cell Explorer GUI and pipeline have no outside dependencies (four required toolboxes are included in the repository in the folder toolboxes).
