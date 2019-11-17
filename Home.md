@@ -10,10 +10,10 @@ Please use the right hand menu to navigate the Wiki documentation for the Cell E
   * [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#introduction)
 
 ## Installation
-Download the repository and add it to your Matlab setpath. There is an example dataset included in the subfolder exampleData, which allows you to explore the interface and its capabilities. The pipeline has two toolboxes as dependencies. Please visit [this page](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline) for further details on installation.
+Download the repository and add it to your Matlab setpath. There is an example dataset included in the subfolder exampleData, which allows you to explore the interface and its capabilities. Please visit [this page](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline) for further details on installation.
 
 ## Running the Cell Explorer
-To run the example data, load the mat-file 'cell_metrics_batch.mat' into Matlab and type:
+To run the provided example data, load the mat-file ['cell_metrics_batch.mat'](https://github.com/petersenpeter/Cell-Explorer/tree/master/exampleData) into Matlab and type:
 
 `CellExplorer('metrics',cell_metrics).`
 
