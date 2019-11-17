@@ -6,17 +6,17 @@
 * [Data structure and format](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-structure-and-format)
 
 ### Dependencies for the pipeline
-The Cell Explorer GUI and pipeline have no outside dependencies except the Matlab toolbox curvefit (that and three required toolboxes are included in the repository in the folder toolboxes). The pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code.
+The Cell Explorer GUI and pipeline have no outside dependencies (four required toolboxes are included in the repository in the folder toolboxes).
 
-**Dependencies (all included)**
-* [Curvefit Matlab Toolbox](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr)
-* [JSONLab Matlab Toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab-a-toolbox-to-encode-decode-json-files)
-* [UMAP Matlab Toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap)
-* [IoSR Matlab Toolbox](https://github.com/IoSR-Surrey/MatlabToolbox)
-
-Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
+**Toolbox dependencies (all included)**
+* [Curvefit Matlab toolbox](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr)
+* [JSONLab Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab-a-toolbox-to-encode-decode-json-files)
+* [UMAP Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap)
+* [IoSR Matlab toolbox](https://github.com/IoSR-Surrey/MatlabToolbox)
 
 ### Instructions for running the pipeline from a data path
+The pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
+
 To run the pipeline from a session struct, please see this example
 [sessionTemplate](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly.
 To run the pipeline from the Matlab Command Window from a session struct type:
