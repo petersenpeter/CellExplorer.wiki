@@ -67,7 +67,7 @@ A matlab struct (ChannelName), stored in a .mat file: sessionName.ChannelName.ch
 The *.channelinfo.mat files should be stored in the basePath.
 
 ### Time series
-A matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieName.timeseries.mat with the following fields:
+A Matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieName.timeseries.mat with the following fields:
 * channel: a 1xQ vector containing a list of Q channel indexes (0-indexed)
 * timestamps: a 1xQ cell with classification assigned to each channel (char)
 * processinginfo: a struct with information about how mat file was generated including the name of the function, version, date and the parameters.
@@ -75,7 +75,7 @@ A matlab struct (timeserieName), stored in a .mat file: sessionName.timeserieNam
 Any other field can be added to the struct containing time series data. The *.timeseries.mat files should be stored in the basePath.
 
 ### Session metadata
-The session struct contains all necessary metadata to process a session. It is structured by data types as defined below. The session struct can be generated using the sessionTemplate.m and visualized with the gui_session.m.
+A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The session struct contains all session-level metadata. It is structured by data types as defined below:
 
 * general:
   * name : name of session
@@ -156,4 +156,4 @@ The session struct contains all necessary metadata to process a session. It is s
     * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
     * equipment : hardware used to acquire the data
 
-The basename.session.mat files should be stored in the basePath.
+The sessionName.session.mat files should be stored in the basePath. The session struct can be generated using the [sessionTemplate.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) and visualized with the [gui_session.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/gui_session.m).
