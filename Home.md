@@ -5,11 +5,6 @@ The Cell Explorer is a Matlab GUI and a standardized pipeline for exploring and 
 ## Wiki content menu
 Please use the right hand menu to navigate the Wiki documentation for the Cell Explorer.
 
-**Content on this page**
-* [Installation](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
-* [Running the Cell Explorer](https://github.com/petersenpeter/Cell-Explorer/wiki#running-the-cell-explorer)
-* [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#introduction)
-
 ## Installation
 Download the repository and add it to your Matlab setpath. There is an example dataset included in the subfolder exampleData, which allows you to explore the interface and its capabilities. Please visit [this page](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline) for further details on installation.
 
