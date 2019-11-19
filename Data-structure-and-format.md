@@ -1,4 +1,4 @@
-**The data is stored in the following data structures (see the definitions below)**
+**The data is stored in the following data structures (see the definitions further down)**
 * Cell metrics
 * Session metadata
 * Spikes
