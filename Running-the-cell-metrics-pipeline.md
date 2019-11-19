@@ -13,6 +13,11 @@ The Cell Explorer GUI and pipeline have no outside dependencies (four required t
 * [UMAP Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap)
 * [IoSR Matlab toolbox](https://github.com/IoSR-Surrey/MatlabToolbox)
 
+The pipeline uses CCGHeart.c. to calculate the CCGs. Compiled versions are included for Windows and Mac, but if you are running Linux you likely have to compile the script. In Matlab, go to Cell-Explorer/calc_CellMetrics/CCG/ and run this line:
+
+mex -O CCGHeart.c
+
+
 ### Instructions for running the pipeline from a data path
 The pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
 
