@@ -73,6 +73,7 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
     * description
 * analysisStats: 
 * analysisTags: 
+  * tagName: the numeric or string values saved in the tag
 * spikeSorting: 
   * method : e.g. Kilosort
   * format : Phy, KiloSort, KlustaViewer, Klustakwik, ...
