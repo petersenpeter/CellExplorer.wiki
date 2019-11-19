@@ -13,7 +13,7 @@ The Cell Explorer GUI and pipeline have no outside dependencies (four required t
 * [UMAP Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap)
 * [IoSR Matlab toolbox](https://github.com/IoSR-Surrey/MatlabToolbox)
 
-The pipeline uses CCGHeart.c. to calculate the CCGs. Compiled versions are included for Windows and Mac, but if you are running Linux you likely have to compile the script. In Matlab, go to Cell-Explorer/calc_CellMetrics/CCG/ and run this line:
+The pipeline uses CCGHeart.c. to calculate the CCGs. Compiled versions are included for Windows and Mac, but if you are using Linux you likely have to compile the script. In Matlab, go to Cell-Explorer/calc_CellMetrics/CCG/ and run this line:
 
 mex -O CCGHeart.c
 
