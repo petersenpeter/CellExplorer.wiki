@@ -11,7 +11,7 @@ The clusteringpath contains the spike-data, including the cell_metrics. The cell
 The cell metrics are kept in a [cell_metrics struct as described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). The cell metrics are stored in: sessionName.cell_metrics.cellinfo.mat in the clustering path.
 
 ### Session metadata
-A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The session struct contains all session-level metadata. It is structured by data types as defined below:
+A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The session struct contains all session-level metadata. The session struct can be generated using the [sessionTemplate.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) and visualized with [gui_session.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/gui_session.m). It is structured by data types as defined below:
 
 * general:
   * name : name of session
@@ -92,10 +92,10 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
     * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
     * equipment : hardware used to acquire the data
 
-The sessionName.session.mat files should be stored in the basepath. The session struct can be generated using the [sessionTemplate.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) and visualized with [gui_session.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/gui_session.m).
+The sessionName.session.mat files should be stored in the basepath.
 
 ### Spikes
-A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat with the following fields:
+A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat. It can be generated with [loadSpikes.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/loadSpikes.m). The Cell Inspector's pipeline (calc_CellMetrics.m) used the script loadSpikes.m, to automatically load spike-data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. The struct has the following fields:
 * ts: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in samples.
 * times: a 1xN cell-struct for N units each containing a 1xM vector with M spike events in seconds.
 * cluID: a 1xN vector with inherited IDs from the applied clustering algorithm.
@@ -108,7 +108,7 @@ A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat
 * spindices: a Kx2 matrix where the first column contains the K spike times for all units and the second column contains the unit index for each spike. 
 * processinginfo: a substruct with information about how the spikes was generated including the name of the function, version, date and the parameters.
 
-Any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike. sessionName.spikes.cellinfo.mat should be located in the clusteringpath and can be generated with [loadSpikes.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/loadSpikes.m). The Cell Inspector's pipeline (calc_CellMetrics.m) used the script loadSpikes.m, to automatically load spike-data from either Kilosort/Phy or Neurosuite and saves it to a spikes struct. The script further automatically detects and loads spike-data located in the clusteringpath.
+Any extra field can be added with info about the units, e.g. the theta phase of each spike for the units, or the position/speed of the animal for each spike. sessionName.spikes.cellinfo.mat should be located in the clusteringpath.
 
 ### Firing rate maps
 A Matlab struct (ratemap) containing firing rat maps, stored in a .mat file: sessionName.ratemap.firingRateMap.mat with the following fields:
