@@ -71,7 +71,6 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
     * inputType : adc, aux, dat, dig ...
     * channels : list of channels (1-indexed)
     * description
-* analysisStats: 
 * analysisTags: 
   * tagName: the numeric or string values saved in the tag
 * spikeSorting: 
