@@ -8,8 +8,8 @@ Please use the right hand menu to navigate the documentation for the Cell Explor
 ### Installation
 Download the repository and add it to your Matlab setpath. There is an example dataset included in the subfolder exampleData, which allows you to explore the interface and its capabilities. Please visit [this page](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline) for further details on installation.
 
-### Running the Cell Explorer with the example dataset
-To try out the Cell Explorer, there is an example dataset included in the repository. Load the mat-file ['cell_metrics_batch.mat'](https://github.com/petersenpeter/Cell-Explorer/tree/master/exampleData) into Matlab and type:
+### Try the Cell Explorer with example data
+There is an example dataset included in the repository. Load the mat-file ['cell_metrics_batch.mat'](https://github.com/petersenpeter/Cell-Explorer/tree/master/exampleData) into Matlab and type:
 
 `CellExplorer('metrics',cell_metrics).`
 
