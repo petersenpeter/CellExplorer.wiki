@@ -17,9 +17,7 @@ There is an example dataset included in the repository. Load the mat-file ['cell
 There is a [tutorial script: CellExplorer_Tutorial.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/CellExplorer_Tutorial.m) included for running the pipeline on your data. Briefly, it consists of three lines of code. In Matlab, go to a session that has a .dat, .xml, and spike sorted data, and type:
 
 `session = sessionTemplate('showGUI',true); % Generates required metadata and shows a GUI for further manual entry` 
-
 `cell_metrics = calc_CellMetrics('session', session); % Runs the pipeline` 
-
 `cell_metrics = CellExplorer('metrics',cell_metrics); % Opens the session in the Cell Explorer` 
 
 ### How to cite
