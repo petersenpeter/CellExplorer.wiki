@@ -1,10 +1,11 @@
+## Data paths
 There are two main paths for each session that the Cell Explorer uses, a basepath and a clusteringpath. 
 
 The basepath contains the raw data and session level files. The data in the basepath should follow this naming convention: sessionName.*, e.g. sessionName.dat and sessionName.lfp (lowpass filtered and downsampled. The lfp file is automatically generated in the pipeline if necessary). The metadata is stored in a sessionName.session.mat file located in the basepath.
 
 The clusteringpath contains the spike-data, including the cell_metrics. The cell metrics are all stored in a cell_metrics struct/file. 
 
-All data structures: spike data, firing rate maps, event data, time series data, and channel specific calculations are all stored in the formats specified below.
+## Data structures
 
 ### Cell metrics
 The cell metrics are kept in a [cell_metrics struct as described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). The cell metrics are stored in: sessionName.cell_metrics.cellinfo.mat in the clustering path.
