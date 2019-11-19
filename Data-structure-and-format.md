@@ -11,7 +11,7 @@
 There are two main paths for each session that the Cell Explorer uses, a basepath and a clusteringpath. The basepath contains the raw data and session level files including .events.mat and .channelinfo.mat files as described below. The data in the basepath should follow this naming convention: sessionName.*, e.g. sessionName.dat or sessionName.lfp. The clusteringpath contains the spike sorted data, including the cell_metrics. The cell metrics are all stored in a cell_metrics struct/file. The cell metrics are calculated from the raw sessionName.dat file and a lowpass filtered and downsampled sessionName.lfp file (the lfp file is automatically generated in the pipeline if required). The spikes, events, and channel specific calculations are all stored in the formats specified below. The necessary metadata is stored in a sessionName.session.mat file located in the basepath folder. Some basic metadata can be extracted from a sessionName.xml (Neurosuite), if it exist in the basepath. Learn more about [the Neurosuite format here](http://neurosuite.sourceforge.net/information.html).
 
 ### Cell metrics
-The cell metrics are kept in a [cell_metrics struct as described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). The cell metrics are stored in a .mat file: sessionName.cell_metrics.cellinfo.mat.
+The cell metrics are kept in a [cell_metrics struct as described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics). The cell metrics are stored in: sessionName.cell_metrics.cellinfo.mat.
 
 ### Session metadata
 A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The session struct contains all session-level metadata. It is structured by data types as defined below:
