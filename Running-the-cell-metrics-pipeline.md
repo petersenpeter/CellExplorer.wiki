@@ -33,7 +33,7 @@ You can also run it directly from a basepath and generate the session struct dir
 
 When calling the pipeline with the sessionTemplate, a GUI will be shown allowing you to edit the metadata both for the input parameters and the session struct. 
 
-To view the result in the Cell Explorer type:
+Once complete, view the result in the Cell Explorer by typing:
 
 `cell_metrics = CellExplorer('metrics',cell_metrics);`
 
