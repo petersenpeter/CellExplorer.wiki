@@ -6,9 +6,9 @@ The Cell Explorer is a Matlab GUI and a standardized pipeline for exploring and 
 Please use the right hand menu to navigate the documentation for the Cell Explorer.
 
 ### Installation
-Download the repository and add it to your Matlab setpath. There is an example dataset included in the subfolder exampleData, which allows you to explore the interface and its capabilities. The pipeline uses CCGHeart.c. to calculate the CCGs. Compiled versions are included for Windows and Mac, but if you are using Linux you likely have to compile the script. In Matlab, go to Cell-Explorer/calc_CellMetrics/CCG/ and run this line:
+Download the repository and add it to your Matlab setpath. The pipeline uses CCGHeart.c. to calculate the CCGs. Compiled versions are included for Windows and Mac. If you are using Linux you have to compile the script. In Matlab, go to Cell-Explorer/calc_CellMetrics/CCG/ and run this line:
 
-mex -O CCGHeart.c
+`mex -O CCGHeart.c`
 
 The Cell Explorer GUI and pipeline have no outside dependencies (four required toolboxes are included in the repository in the folder toolboxes).
 
