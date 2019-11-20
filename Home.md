@@ -26,8 +26,7 @@ There is an example dataset included in the repository. Load the mat-file ['cell
 ### Tutorial for running the pipeline on your data
 There is a [tutorial script: CellExplorer_Tutorial.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/CellExplorer_Tutorial.m) included for running the pipeline on your data.
 
-### How to cite
-Please use below DOI for citing the Cell Explorer in your research and publications:
+### Please use below DOI for citing the Cell Explorer in your research and publications:
 
 The Cell Explorer: a graphical user interface and a standardized pipeline for exploring and classifying single cells. By Peter C. Petersen and György Buzsáki. 2019.
 
