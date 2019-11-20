@@ -2,7 +2,6 @@
 * [Wiki home](https://github.com/petersenpeter/Cell-Explorer/wiki)
   * [Installation](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
   * [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#try-the-cell-explorer-with-example-data)
-  * [How to cite](https://github.com/petersenpeter/Cell-Explorer/wiki#how-to-cite)
 * Cell metrics pipeline
   * [Running the pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
   * [What is calculated](https://github.com/petersenpeter/Cell-Explorer/wiki/Features-calculated)
