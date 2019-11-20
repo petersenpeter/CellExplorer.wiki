@@ -22,8 +22,15 @@ mex -O CCGHeart.c
 The pipeline follows the data standards [described in below section](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline#data-formats). The Cell Explorer is built upon [Neurosuite](http://neurosuite.sourceforge.net/information.html) and buzcode for some of the analysis code. Saving your data in the specified data formats, integrates your data better with the Cell Explorer, allowing you to plot spike rasters and event histograms among other things.
 
 To run the pipeline from a session struct, please see this example
-[sessionTemplate.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly.
-To run the pipeline from the Matlab Command Window from a session struct type:
+[sessionTemplate.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) file for how to format this properly. You can edit the template to fit to your data.
+
+`session = sessionTemplate;`
+
+You can also view the session struct in a GUI:
+
+`session = gui_session(session);`
+
+To run the pipeline from the Matlab Command Window from the session struct type:
 
 `cell_metrics = calc_CellMetrics('session', session);`
 
