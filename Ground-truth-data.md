@@ -1,1 +1,1 @@
-To be continued
+There is a set of ground truth cells included. The plan is to expand this with a greater selection and cell count and ultimately do classification from ground truth cell metrics. If you have opto-tagged data that you are interested in sharing/including, please reach out to me.
