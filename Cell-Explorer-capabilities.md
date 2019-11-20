@@ -1,3 +1,4 @@
+![](https://buzsakilab.com/wp/wp-content/uploads/2019/11/CellExplorerAnimation.gif)
 The Cell Explorer is a graphical user interface that allow you to explore your data on a single cell level. Each of the plots are interactive using your mouse and keyboard.
 
 ### Introduction
@@ -48,4 +49,3 @@ The Cell Explorer automatically saves your manual curation every 6 classificatio
 
 The Cell Explorer is capable of loading datasets from and writing to the Buzsaki lab database. Please setup your credentials and local paths as [described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database).
 
-![](http://i.imgur.com/60bts.gif)
