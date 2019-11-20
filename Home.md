@@ -10,7 +10,6 @@ Download the repository and add it to your Matlab setpath. There is an example d
 
 mex -O CCGHeart.c
 
-### Dependencies for the pipeline
 The Cell Explorer GUI and pipeline have no outside dependencies (four required toolboxes are included in the repository in the folder toolboxes).
 
 **Toolbox dependencies (all included)**
