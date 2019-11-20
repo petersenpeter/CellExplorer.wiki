@@ -1,3 +1,5 @@
+![Cell Explorer](https://buzsakilab.com/wp/wp-content/uploads/2019/11/CellExplorerAnimation.gif)
+
 The Cell Explorer is a graphical user interface that allow you to explore your data on a single cell level. Each of the plots are interactive using your mouse and keyboard.
 
 ### Introduction
