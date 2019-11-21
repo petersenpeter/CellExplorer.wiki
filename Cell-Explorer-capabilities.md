@@ -10,6 +10,8 @@ The GUI has 4-9 plots, where the top row is dedicated to population level displa
 * **Middle mouse click**: activate a group selection function allowing you to draw a polygon (with left mouse clicks) to select multiple cells (finish with a right mouse click; delete points with middle mouse click).
 * **Mouse scroll wheel**: zoom in or out at the location of the mouse cursor. When zooming on one of the axis, only that dimension is zoomed. 
 
+The [interface panels are described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels) and the [keyboard shortcuts here](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts).
+
 ## Classification
 You can do direct classification in the GUI. The following types of classification can be performed.
 * **Putative cell type**: You can create new cell types directly in the GUI.
@@ -28,13 +30,13 @@ Monosynaptic connections are determined in the pipeline, and you can visualize t
 **Interface for adjustment of monosynaptic connections**
 ![](https://buzsakilab.com/wp/wp-content/uploads/2019/11/Cell-Explorer-gui_monosyn.png)
 
-## Reference data
+### Reference data
 To help you characterize your own data, you can load reference data provided by our lab.
 
-## Ground truth data
+### Ground truth data
 There are a subset of ground truth cell types provided.
 
-## Share your cell metrics in your publications or with your peers
+### Share your cell metrics in your publications or with your peers
 You can save your combined cell metrics from a study into a single mat file that can be shared together with a publication. This allows peers to verify your classification or use your cell metrics directly. 
 
 
