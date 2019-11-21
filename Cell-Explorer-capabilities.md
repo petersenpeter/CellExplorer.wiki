@@ -36,8 +36,8 @@ To help you characterize your own data, you can load reference data provided by 
 ### Ground truth data
 There are a subset of ground truth cell types provided.
 
-### Share your cell metrics in your publications or with your peers
-You can save your combined cell metrics from a study into a single mat file that can be shared together with a publication. This allows peers to verify your classification or use your cell metrics directly. 
+### Share cell metrics in your publications or with your peers
+You can save your combined cell metrics from a study into a single mat file that can be shared together with a publication. This allows peers to verify your classification or use your cell metrics directly. You can save the mat file from the Cell Explorer from the menu File -> Save classification.
 
 
 **Metrics table**
