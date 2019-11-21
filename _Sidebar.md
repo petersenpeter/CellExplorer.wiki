@@ -17,5 +17,5 @@
   * [Ground truth data](https://github.com/petersenpeter/Cell-Explorer/wiki/Ground-truth-data)
 * Buzsaki lab database
   * [Preparation for using the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
-  * [Loading sessions from the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Use-public-data-as-reference)
+  * [Loading sessions from the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Loading-sessions-from-the-database)
   * [Use our public data as reference](https://github.com/petersenpeter/Cell-Explorer/wiki/Use-public-data-as-reference)
