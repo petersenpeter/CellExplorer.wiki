@@ -14,7 +14,7 @@ Mouse actions in plots
 You can do direct classification in the GUI. The following types of classification can be performed.
 * **Putative cell type**: You can create new cell types directly in the GUI.
 * **Brain region**: Allen institute atlas.
-* **Deep-superficial**:  
+* **Deep-superficial**: Deep superficial assignment can be done in the Cell Explorer cell-wise and in a separate gui channel-wise.
 * **Labels**: You can assign your own labels to any cell.
 * **Tags**: A selection of predetermined tags can also be assigned. 
 * **Ground truth cell types**: Ground truth data can be analysed directly in the GUI.
