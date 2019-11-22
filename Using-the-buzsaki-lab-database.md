@@ -8,9 +8,9 @@ Once the Cell Explorer has been added to your Matlab Set Path, you should provid
 
 In the Matlab file, replace the two lines below with your credentials:
 
-credentials.username = 'user';`
+`credentials.username = 'user';`
 
-credentials.password = 'password';`
+`credentials.password = 'password';`
 
 ### Define paths to data repositories
 Paths are generated from the [repository](https://buzsakilab.com/wp/repositories/) definition in the database. Here you need to define the root path for each repository in [db_local_repositories.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/db/db_local_repositories.m). To use the NYUshare_Datasets (the NYU share dataset directory), you must define the system path to the repository, e.g.:
