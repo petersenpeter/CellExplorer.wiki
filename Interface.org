@@ -1,6 +1,6 @@
 [[https://buzsakilab.com/wp/wp-content/uploads/2019/11/Cell-Explorer-Interface-description.png]]
 
-The interface consists of 5 panels placed on either side of the graphs: The right side consists of a Navigation panel, Cell Assignment panel, Display Settings panel and a File handling panel. The left side has a Plot selection panel. The panels are described in details below.
+The interface consists of 5 panels placed on either side of the graphs: a Navigation panel, Cell Assignment panel, Display Settings panel and a Plot selection panel. The panels are described in details below. There are many [[keyboard shortcuts][https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts]] that allow you to quickly navigate your data. Press H in the cell Explorer to learn Keyboard shortcuts. 
 
 *** Navigation panel
 The Navigation panel allows you can navigate and select which cell to display.
@@ -10,8 +10,6 @@ Right arrow: navigate to the next cell (n+1).
 Left arrow: navigate to the previous cell (n-1).
 
 GoTo: Opens a dialog box that allows you go to a specific cell number or to a specific session, when visualizing a batch of sessions.
-
-There are many keyboard shortcuts that allow you to quickly navigate your data. Press H in the cell Explorer to learn Keyboard shortcuts.
 
 *** Cell Assignment panel
 The Cell Assignment panel allows you to perform relevant types of cell-assignments such as cell-type, Deep/Superficial, assign Brain region or Labels.
