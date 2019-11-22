@@ -104,7 +104,14 @@ A Matlab struct (spikes), stored in a .mat file: sessionName.spikes.cellinfo.mat
 * maxWaveformCh: a 1xN vector with the channel for the maximum waveform for the units (0-indexed) 
 * maxWaveformCh1: a 1xN vector with the channel for the maximum waveform for the units (1-indexed) 
 * total: a 1xN vector with the total number of spikes for each unit.
-* amplitudes: a 1xN vector with spike waveform amplitude in µV.
+* peakVoltage: a 1xN vector with spike waveform amplitude (µV).
+* filtWaveform: a 1xN cell-struct with spike waveforms from maxWaveformChannel (µV).
+* filtWaveform_std: a 1xN cell-struct with the std of the spike waveforms (µV).
+* rawWaveform: a 1xN cell-struct with raw spike waveforms (µV).
+* rawWaveform_std: a 1xN cell-struct with std of the raw spike waveforms (µV).
+* timeWaveform: a 1xN cell-struct with spike timestamps for the waveforms (ms).
+* numcells: number of cells.
+* sessionName: name of the session (string).
 * spindices: a Kx2 matrix where the first column contains the K spike times for all units and the second column contains the unit index for each spike. 
 * processinginfo: a substruct with information about how the spikes was generated including the name of the function, version, date and the parameters.
 
