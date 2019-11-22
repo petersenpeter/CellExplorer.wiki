@@ -57,3 +57,11 @@ Select plot style: Allows you to display a double histogram along the X and Y ax
 Select color group: A dropdown menu with cell-array metrics, which allows you to group the cells according to these metrics including, Deep-Superficial, Brain regions and Labels. When selecting another option than cell-types, two new menu items appears below the dropdown that allows you to select a subset of groups in the scatter plots, and further combine this selection with a potential subset selection in Cell types.
 
 Group by cell-type: Allows you to define a subset of cells that fulfills both the selection in cell-types and the selection in color group, but group the data according to cell types.
+
+**Metrics table**
+
+The table contains all numeric values for the selected cell and is updated as you navigate the interface. 
+
+**Message log**
+
+At the bottom of the interface, there is a message log showing details about the actions performed.
