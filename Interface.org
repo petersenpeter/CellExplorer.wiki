@@ -16,7 +16,7 @@ The Navigation panel allows you can navigate and select which cell to display.
 + *Middle mouse click*: activate a group selection function allowing you to draw a polygon (with left mouse clicks) to select multiple cells (finish with a right mouse click; delete points with middle mouse click).
 + *Mouse scroll wheel*: zoom in or out at the location of the mouse cursor. When zooming on one of the axis, only that dimension is zoomed. 
 
-*** Cell Assignment panel
+*** Cell Assignment
 The Cell Assignment panel allows you to perform relevant types of cell-assignments such as cell-type, Deep/Superficial, assign Brain region or Labels.
 
 Cell-type list: You can assign/alter cell-type of the current cell by clicking a cell-type on the list. 
@@ -41,7 +41,7 @@ MonoSyn: [None/Selected/All] Display monosynaptic connections for selected cell 
 
 Display synaptic connections: You can select in which of the plots you want the mono-synaptic connections displayed, using the toggles for the three main scatter plots.
 
-*** Plot selection panel
+*** Plot selection
 The plot selection panel allows you to customize the first scatter plot, select what data to display, change the axis type, adjust the plotting style and the color groups.
 
 Select X,Y and Z data: Allows you to select what metrics that are displayed on the X,Y and Z axes respectively.
@@ -57,9 +57,7 @@ Select color group: A dropdown menu with cell-array metrics, which allows you to
 Group by cell-type: Allows you to define a subset of cells that fulfills both the selection in cell-types and the selection in color group, but group the data according to cell types.
 
 *Metrics table*
-
 The table contains all numeric values for the selected cell and is updated as you navigate the interface. 
 
 *Message log*
-
 At the bottom of the interface, there is a message log showing details about the actions performed.
