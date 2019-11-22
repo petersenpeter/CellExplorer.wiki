@@ -14,8 +14,8 @@ The Cell Explorer GUI and pipeline have no outside dependencies (four required t
 
 **Toolbox dependencies (all included)**
 * [Curvefit Matlab toolbox](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr) (ACG fit in pipeline)
-* [JSONLab Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab-a-toolbox-to-encode-decode-json-files) (db tools)
-* [UMAP Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap) (Cell Explorer for clustering)
+* [JSONLab Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab-a-toolbox-to-encode-decode-json-files) (required for db tools)
+* [UMAP Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap) (clustering in Cell Explorer)
 * [IoSR Matlab toolbox](https://github.com/IoSR-Surrey/MatlabToolbox) (lfp filtering in pipeline)
 
 ### Try the Cell Explorer with example data
