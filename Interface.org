@@ -19,15 +19,15 @@ The Navigation panel allows you can navigate and select which cell to display.
 *** Cell Assignment
 The Cell Assignment panel allows you to perform relevant types of cell-assignments such as cell-type, Deep/Superficial, assign Brain region or Labels.
 
-Cell-type list: You can assign/alter cell-type of the current cell by clicking a cell-type on the list. 
++ Cell-type list: You can assign/alter cell-type of the current cell by clicking a cell-type on the list. 
 
-O Polygon: Perform cell classification on a group of cells by drawing a polygon circling the points in either of the scatter plots, waveforms, or ACGs. 
++ O Polygon: Perform cell classification on a group of cells by drawing a polygon circling the points in either of the scatter plots, waveforms, or ACGs. 
 
-+ Cell-type: Allows you to add a new cell type.
++ + Cell-type: Allows you to add a new cell type.
 
-Region: Brain region assignment of the selected cell according to the Allan Institute Brain Atlas.
++ Region: Brain region assignment of the selected cell according to the Allan Institute Brain Atlas.
 
-Label: Assign a label to the selected cell. Labels are saved to the cell_metrics structure.
++ Label: Assign a label to the selected cell. Labels are saved to the cell_metrics structure.
 
 *** Display Settings
 The Display Settings panel allows you to customize the plots in the Cell Explorer. 
