@@ -3,15 +3,6 @@ The Cell Explorer is a graphical user interface that allow you to explore your d
 ### Introduction
 The GUI has 4-9 plots, where the top row is dedicated to population level displays and below are customizable plots for individual cells. Further there is a table with metrics for the selected cell and [interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface) on both sides. The left side panel is used for the custom population-level plot and the right side has the remaining elements for navigation, classification and customization of the interface. There are a number of [keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts) allowing for easier navigation and interaction with your data. In the Cell Explorer, the list of keyboard shortcuts can be viewed by pressing 'H'. Further there is an extensible top menu with options.
 
-## Navigation and cell selection
-**Mouse actions in plots**
-* **Left mouse click**: go to nearest cell. 
-* **Right mouse click**: select nearest cell. Cell point/trace is highlighted and Cell ID is displayed for selected cell(s).
-* **Middle mouse click**: activate a group selection function allowing you to draw a polygon (with left mouse clicks) to select multiple cells (finish with a right mouse click; delete points with middle mouse click).
-* **Mouse scroll wheel**: zoom in or out at the location of the mouse cursor. When zooming on one of the axis, only that dimension is zoomed. 
-
-The [interface panels are described here](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels) and the [keyboard shortcuts here](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts).
-
 ## Classification
 You can do direct classification in the GUI. The following types of classification can be performed.
 * **Putative cell type**: You can create new cell types directly in the GUI.
