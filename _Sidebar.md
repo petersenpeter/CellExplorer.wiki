@@ -10,7 +10,7 @@
   * [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
 * Cell Explorer GUI
   * [Capabilities](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-Explorer-capabilities)
-  * [Interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface-panels)
+  * [Interface](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface)
   * [Preferences](https://github.com/petersenpeter/Cell-Explorer/wiki/Preferences)
   * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
   * [Loading and visualizing spike and event data](https://github.com/petersenpeter/Cell-Explorer/wiki/Spike-and-event-data)
