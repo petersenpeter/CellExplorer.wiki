@@ -39,15 +39,6 @@ There are a subset of ground truth cell types provided.
 ### Share cell metrics in your publications or with your peers
 You can save your combined cell metrics from a study into a single mat file that can be shared together with a publication. This allows peers to verify your classification or use your cell metrics directly. You can save the mat file from the Cell Explorer from the menu File -> Save classification.
 
-
-**Metrics table**
-
-The table contains all numeric values for the selected cell and is updated as you navigate the interface. 
-
-**Message log**
-
-At the bottom of the interface, there is a message log showing details about the actions performed.
-
 **Autosave**
 
 The Cell Explorer automatically saves your manual curation every 6 classification action (actions include changes to cell-type, deep-superficial assignment and brain region). You can turn this feature off or adjust the autosave-interval in preferences. The autosave only saves your progress to the workspace and you have to save your changes to the original cell_metrics file through the Cell Explorer interface.
