@@ -2,14 +2,19 @@
 
 The interface consists of 5 panels placed on either side of the graphs: a Navigation panel, Cell Assignment panel, Display Settings panel and a Plot selection panel. The panels are described in details below. There are many [[https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts][keyboard shortcuts]] that allow you to quickly navigate your data. Press H in the cell Explorer to learn Keyboard shortcuts. 
 
-*** Navigation panel
+## Navigation and cell selection
 The Navigation panel allows you can navigate and select which cell to display.
-
 Right arrow: navigate to the next cell (n+1).
 
 Left arrow: navigate to the previous cell (n-1).
 
 GoTo: Opens a dialog box that allows you go to a specific cell number or to a specific session, when visualizing a batch of sessions.
+
+**Mouse actions in plots**
+* **Left mouse click**: go to nearest cell. 
+* **Right mouse click**: select nearest cell. Cell point/trace is highlighted and Cell ID is displayed for selected cell(s).
+* **Middle mouse click**: activate a group selection function allowing you to draw a polygon (with left mouse clicks) to select multiple cells (finish with a right mouse click; delete points with middle mouse click).
+* **Mouse scroll wheel**: zoom in or out at the location of the mouse cursor. When zooming on one of the axis, only that dimension is zoomed. 
 
 *** Cell Assignment panel
 The Cell Assignment panel allows you to perform relevant types of cell-assignments such as cell-type, Deep/Superficial, assign Brain region or Labels.
