@@ -2,7 +2,7 @@
 
 The interface consists of 5 panels placed on either side of the graphs: a Navigation panel, Cell Assignment panel, Display Settings panel and a Plot selection panel. The panels are described in details below. There are many [[https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts][keyboard shortcuts]] that allow you to quickly navigate your data. Press H in the cell Explorer to learn Keyboard shortcuts. 
 
-## Navigation and cell selection
+*** Navigation and cell selection
 The Navigation panel allows you can navigate and select which cell to display.
 Right arrow: navigate to the next cell (n+1).
 
