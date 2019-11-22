@@ -38,11 +38,6 @@ MonoSyn: [None/Selected/All] Display monosynaptic connections for selected cell 
 
 Display synaptic connections: You can select in which of the plots you want the mono-synaptic connections displayed, using the toggles for the three main scatter plots.
 
-*** File handling panel 
-Load dataset from database: Using the buzsakilab database, you can load sessions from the database that cell metrics have been calculated for. You can load a batch of sessions from the database. 
-
-Save classification: Allows you to save the performed classification back to the original cell_metrics.mat files, even with a batch of sessions. Further you can save the cell_metrics to a new mat file.
-
 *** Plot selection panel
 The plot selection panel allows you to customize the first scatter plot, select what data to display, change the axis type, adjust the plotting style and the color groups.
 
@@ -58,10 +53,10 @@ Select color group: A dropdown menu with cell-array metrics, which allows you to
 
 Group by cell-type: Allows you to define a subset of cells that fulfills both the selection in cell-types and the selection in color group, but group the data according to cell types.
 
-**Metrics table**
+*Metrics table*
 
 The table contains all numeric values for the selected cell and is updated as you navigate the interface. 
 
-**Message log**
+*Message log*
 
 At the bottom of the interface, there is a message log showing details about the actions performed.
