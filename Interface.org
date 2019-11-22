@@ -4,11 +4,11 @@ The interface consists of 5 panels placed on either side of the graphs: a Naviga
 
 *** Navigation and cell selection
 The Navigation panel allows you can navigate and select which cell to display.
-Right arrow: navigate to the next cell (n+1).
++ Right arrow: navigate to the next cell (n+1).
 
-Left arrow: navigate to the previous cell (n-1).
++ Left arrow: navigate to the previous cell (n-1).
 
-GoTo: Opens a dialog box that allows you go to a specific cell number or to a specific session, when visualizing a batch of sessions.
++ GoTo: Opens a dialog box that allows you go to a specific cell number or to a specific session, when visualizing a batch of sessions.
 
 *Mouse actions in plots*
 + *Left mouse click*: go to nearest cell. 
