@@ -1,6 +1,6 @@
 [[https://buzsakilab.com/wp/wp-content/uploads/2019/11/Cell-Explorer-Interface-description.png]]
 
-### Introduction
+*** Introduction
 The interface consists of 4-9 main plots, where the top row is dedicated to population level displays and other plots are customizable plots for individual cells. There is a table with metrics for the selected cell. The surrounding interface consists of 5 panels placed on either side of the graphs: a Navigation panel, Cell Assignment panel, Display Settings panel and a Plot selection panel. The panels are described in details below. There are [[https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts][keyboard shortcuts]] that allow you to quickly navigate your data. Press H in the cell Explorer to learn Keyboard shortcuts. 
 
 *** Navigation and cell selection
