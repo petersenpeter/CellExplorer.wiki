@@ -1,8 +1,5 @@
 The Cell Explorer is a graphical user interface that allow you to explore your data on a single cell level. Each of the plots are interactive using your mouse and keyboard.
 
-### Introduction
-The GUI has 4-9 plots, where the top row is dedicated to population level displays and below are customizable plots for individual cells. Further there is a table with metrics for the selected cell and [interface panels](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface) on both sides. The left side panel is used for the custom population-level plot and the right side has the remaining elements for navigation, classification and customization of the interface. There are a number of [keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts) allowing for easier navigation and interaction with your data. In the Cell Explorer, the list of keyboard shortcuts can be viewed by pressing 'H'. Further there is an extensible top menu with options.
-
 ## Classification
 You can do direct classification in the GUI. The following types of classification can be performed.
 * **Putative cell type**: You can create new cell types directly in the GUI.
