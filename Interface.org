@@ -57,14 +57,13 @@ Select color group: A dropdown menu with cell-array metrics, which allows you to
 
 Group by cell-type: Allows you to define a subset of cells that fulfills both the selection in cell-types and the selection in color group, but group the data according to cell types.
 
-*Filter by free text*
+*** Filter by free text
 A filter field is located in the top left corner of the interface. You can filter by text strings or by specific criteria from numeric fields. You can further combine criteria by and/or logic e.g.:
 
 Filter by text string "MS" and firing rate > 5Hz: 
 #+BEGIN_EXAMPLE
 MS & .firingRate > 5
 #+END_EXAMPLE
-
 
 Filter by MS or HIP:
 #+BEGIN_EXAMPLE
@@ -76,8 +75,8 @@ Filter by ab_ratio > 1 and troughToPeak > 0.6ms
 .ab_ratio > 1 & .troughToPeak > 0.6
 #+END_EXAMPLE
 
-*Metrics table*
+*** Metrics table
 The table contains all numeric values for the selected cell and is updated as you navigate the interface. 
 
-*Message log*
+*** Message log
 At the bottom of the interface, there is a message log showing details about the actions performed.
