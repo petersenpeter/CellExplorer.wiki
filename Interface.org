@@ -61,14 +61,20 @@ Group by cell-type: Allows you to define a subset of cells that fulfills both th
 A filter field is located in the top left corner of the interface. You can filter by text strings or by specific criteria from numeric fields. You can further combine criteria by and/or logic e.g.:
 
 Filter by text string "MS" and firing rate > 5Hz: 
-´MS & .firingRate > 5´
+#+BEGIN_EXAMPLE
+MS & .firingRate > 5
+#+END_EXAMPLE
+
 
 Filter by MS or HIP:
-´MS | HIP´
+#+BEGIN_EXAMPLE
+MS | HIP
+#+END_EXAMPLE
 
 Filter by ab_ratio > 1 and troughToPeak > 0.6ms
-´.ab_ratio > 1 & .troughToPeak > 0.6´
-
+#+BEGIN_EXAMPLE
+.ab_ratio > 1 & .troughToPeak > 0.6
+#+END_EXAMPLE
 
 *Metrics table*
 The table contains all numeric values for the selected cell and is updated as you navigate the interface. 
