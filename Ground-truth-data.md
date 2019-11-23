@@ -1,1 +1,9 @@
-There is a set of ground truth cells included. The plan is to expand this with a greater selection and cell count and ultimately do classification from ground truth cell metrics. If you have opto-tagged data that you are interested in sharing/including, please reach out to me.
+A small selection of ground truth cells are included. This list will be expanded with a greater selection and cell count. The plan is to ultimately do classification from ground truth cell metrics. If you have opto-tagged data that you are interested in sharing/including, please reach out to me.
+
+
+You can also implement your own ground truth cells into the pipeline or do the classification in the Cell Explorer. Once classified you can share your list with with collaborators or provide them for publications.
+
+### Classifying your cells in the Cell Explorer
+
+### How the classification done
+
