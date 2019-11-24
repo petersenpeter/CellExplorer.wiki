@@ -11,7 +11,7 @@
 * Cell Explorer GUI
   * [Capabilities](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-Explorer-capabilities)
   * [Interface](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface)
-  * [Single-cell-plot-options](https://github.com/petersenpeter/Cell-Explorer/wiki/Single-cell-plot-options)
+  * [Single cell plot options](https://github.com/petersenpeter/Cell-Explorer/wiki/Single-cell-plot-options)
   * [Preferences](https://github.com/petersenpeter/Cell-Explorer/wiki/Preferences)
   * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
   * [Loading and visualizing spike and event data](https://github.com/petersenpeter/Cell-Explorer/wiki/Spike-and-event-data)
