@@ -13,7 +13,7 @@ The cell metrics are kept in a [cell_metrics struct as described here](https://g
 ### Session metadata
 A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The session struct contains all session-level metadata. The session struct can be generated using the [sessionTemplate.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/sessionTemplate.m) and visualized with [gui_session.m](https://github.com/petersenpeter/Cell-Explorer/blob/master/calc_CellMetrics/gui_session.m). It is structured by data types as defined below:
 
-* general:
+* general
   * name : name of session
   * investigator : investigator of the session
   * projects : projects the session belong to
@@ -24,13 +24,13 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
   * duration : the total duration of the session (seconds)
   * sessionType : type of session (chronic/acute)
   * notes : any notes
-* animal:
+* animal
   * name : name of animal
   * sex : sex of animal
   * species : species of animal
   * strain : strain of animal
   * geneticLine : genetic line of animal
-* epochs:
+* epochs
   * name
   * behavioralParadigm
   * builtMaze
@@ -38,7 +38,7 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
   * manipulations
   * startTime
   * stopTime
-* extracellular: 
+* extracellular
   * equipment : hardware used to acquire the data
   * fileFormat : format of the raw data
   * sr : sample rate
@@ -51,29 +51,29 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
   * precision : e.g. signed int16.
   * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
   * srLFP : sample rate of the LFP file
-* brainRegions: 
+* brainRegions
   * regionAcronym : e.g. CA1 or HIP, Allen institute Atlas
     * brainRegion 
     * channels : list of channels
     * spikeGroups : list of spike groups
-* channelTags: 
+* channelTags
   * tagName (e.g. Theta, Cortical, Ripple, Bad)
     * channels : list of channels (1-indexed)
     * spikeGroups : list of spike groups (1-indexed)
-* behavioralTracking: 
+* behavioralTracking
   * equipment : hardware used to acquire the data
   * filenames : file names containing the tracking
   * framerate : frame rate of the tracking
   * notes
-* inputs: 
+* inputs
   * inputTag : unique name, e.g. temperature, stimPulses,OptitrackTTL
     * equipment : hardware used to acquire the data
     * inputType : adc, aux, dat, dig ...
     * channels : list of channels (1-indexed)
     * description
-* analysisTags: 
+* analysisTags
   * tagName: the numeric or string values saved in the tag
-* spikeSorting: 
+* spikeSorting
   * method : e.g. Kilosort
   * format : Phy, KiloSort, KlustaViewer, Klustakwik, ...
   * relativePath : relative to base/sessionpath
@@ -82,7 +82,7 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
   * notes
   * cellMetrics : (boolean) if the cell metrics has been run
   * manuallyCurated : (boolean) if manual curation has been performed
-* timeseries: 
+* timeseries
   * typeTag : unique type (adc, aux, dat, dig ...)
     * fileName : file name
     * precision : e.g. int16
