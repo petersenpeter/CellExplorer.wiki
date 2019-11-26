@@ -45,9 +45,9 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
   * nChannels : number of channels
   * nSamples : number of samples
   * nElectrodeGroups : number of electrode groups
-  * electrodeGroups (struct) : struct with definition of electrode groups (0-indexed)
+  * electrodeGroups (struct) : struct with definition of electrode groups (1-indexed)
   * nSpikeGroups : number of spike groups
-  * spikeGroups (struct) : struct with definition of spike groups (0-indexed)
+  * spikeGroups (struct) : struct with definition of spike groups (1-indexed)
   * precision : e.g. signed int16.
   * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
   * srLFP : sample rate of the LFP file
