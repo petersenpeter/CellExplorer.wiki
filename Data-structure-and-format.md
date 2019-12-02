@@ -55,11 +55,11 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
   * regionAcronym : e.g. CA1 or HIP, Allen institute Atlas
     * brainRegion 
     * channels : list of channels
-    * spikeGroups : list of spike groups
+    * electrodeGroups : list of electrode groups
 * channelTags
   * tagName (e.g. Theta, Cortical, Ripple, Bad)
     * channels : list of channels (1-indexed)
-    * spikeGroups : list of spike groups (1-indexed)
+    * electrodeGroups : list of electrode groups (1-indexed)
 * behavioralTracking
   * equipment : hardware used to acquire the data
   * filenames : file names containing the tracking
