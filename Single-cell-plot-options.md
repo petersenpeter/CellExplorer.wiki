@@ -28,6 +28,6 @@ PSTHs can be shown for either sessionName.*.psth.mat files or for sessionName.*.
 ![PSTH](https://buzsakilab.com/wp/wp-content/uploads/2019/12/psth_ripples.png)
 
 ### Spike rasters
-The raw spiking data can also be loaded 
+The raw spiking data can also be loaded. [Click here to learn more about how to generate the spike raster plots](https://github.com/petersenpeter/Cell-Explorer/wiki/Spike-and-event-data).
 ![Rasters](https://buzsakilab.com/wp/wp-content/uploads/2019/12/spikeRaster.png)
 ![Rasters in the Cell Explorer](https://buzsakilab.com/wp/wp-content/uploads/2019/12/spikeRasterCellExplorer.png)
