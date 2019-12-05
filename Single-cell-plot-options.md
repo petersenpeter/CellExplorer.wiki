@@ -1,4 +1,11 @@
-The single cells can be plotted with various plot options: waveforms, ACGs, ISIs, CCGs, PSTHs, response curves and firing rate maps.
+The single cells can be plotted with various plot options: 
+* waveforms
+* ACGs
+* ISIs
+* CCGs
+* PSTHs
+* response curves
+* Firing rate maps
 
 ### Waveforms
 There are three types of waveform plots: single waveform with noise curves in absolute amplitude, z-scored waveforms across population, and color plot with same z-scored waveforms. Further there are filtered and unfiltered waveform plot options. 
