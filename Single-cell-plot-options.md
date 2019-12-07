@@ -7,7 +7,7 @@ The single cells can be plotted with various plot options:
 * response curves
 * Firing rate maps
 
-You can create [your own custom plots](https://github.com/petersenpeter/Cell-Explorer/wiki/Custom-single-cell-plots)by saving plot function in the customPlots folder.
+You can create [your own custom plots](https://github.com/petersenpeter/Cell-Explorer/wiki/Custom-single-cell-plots), which can be loaded and displayed in the Cell Explorer, by saving plot function in the customPlots folder.
 
 ### Waveforms
 There are three types of waveform plots: single waveform with noise curves in absolute amplitude, z-scored waveforms across population, and color plot with same z-scored waveforms. Further there are filtered and unfiltered waveform plot options. 
