@@ -16,6 +16,7 @@
   * [Keyboard shortcuts](https://github.com/petersenpeter/Cell-Explorer/wiki/Keyboard-shortcuts)
   * [Loading and visualizing spike and event data](https://github.com/petersenpeter/Cell-Explorer/wiki/Spike-and-event-data)
   * [Ground truth data](https://github.com/petersenpeter/Cell-Explorer/wiki/Ground-truth-data)
+  * [Custom single cell plots](https://github.com/petersenpeter/Cell-Explorer/wiki/Custom-single-cell-plots)
 * Buzsaki lab database
   * [Preparation for using the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Using-the-buzsaki-lab-database)
   * [Loading sessions from the database](https://github.com/petersenpeter/Cell-Explorer/wiki/Loading-sessions-from-the-database)
