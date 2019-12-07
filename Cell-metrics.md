@@ -31,8 +31,8 @@ The Cell Explorer used a single Matlab struct for handling all cell metrics call
 ### Waveform based metrics
 * waveforms: Spike waveform struct with below fields
   * filt: Average filtered spike waveform from channel with max amplitude. Highpass filtered above 500Hz to standardize waveforms.
-* raw: Average raw spike waveform from channel with max amplitude. 
-* time: Time vector for average raw spike waveform from channel with max amplitude.
+  * raw: Average raw spike waveform from channel with max amplitude. 
+  * time: Time vector for average raw spike waveform from channel with max amplitude.
 * maxWaveformCh: Max channel zero-indexed: The channel where the spike has the largest amplitude.
 * maxWaveformCh1: Max channel one-indexed: The channel where the spike has the largest amplitude.
 * troughToPeak: Trough-to-peak latency is defined from the trough to the following peak of the waveform. 
