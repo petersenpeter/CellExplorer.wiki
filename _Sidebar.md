@@ -7,6 +7,7 @@
   * [What is calculated](https://github.com/petersenpeter/Cell-Explorer/wiki/Features-calculated)
   * [Data structure and format](https://github.com/petersenpeter/Cell-Explorer/wiki/Data-structure-and-format)
   * [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
+  * [Custom calculations](https://github.com/petersenpeter/Cell-Explorer/wiki/Custom-calculations)
   * [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
 * Cell Explorer GUI
   * [Capabilities](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-Explorer-capabilities)
