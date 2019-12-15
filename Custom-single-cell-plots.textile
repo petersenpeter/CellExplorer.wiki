@@ -1,4 +1,4 @@
-Custom single cell plots can be created and loaded in the Cell Explorer. Custom plot functions should be located in the folder /customPlots. Each plot must be saved individually and there is a template available to get you started:
+Custom single cell plots can be created and loaded in the Cell Explorer. Custom plot functions must be located in the subfolder /+customPlots. Each plot must be saved individually, for them to be loaded in the Cell Explorer. There is a template available to get you started:
 
 <pre><code>function subsetPlots = template(cell_metrics,UI,ii,col)
     subsetPlots = [];
