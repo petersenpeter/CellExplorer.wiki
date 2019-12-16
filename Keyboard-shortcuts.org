@@ -14,10 +14,9 @@ Keyboard shortcuts allow you to quickly interact with your data in the Cell Expl
 
 *** Cell assignment actions
 - 1-9 : Assign Cell-types
-- D : Assign Deep
 - C : Assign Cortical
 - U : Assign Unknown
-- B : Assign Brain region
+- +B : Assign Brain region
 - L : Assign Label
 - + : Add Cell-type
 - Z : Undo assignment
