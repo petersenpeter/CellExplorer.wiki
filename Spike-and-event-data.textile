@@ -2,7 +2,7 @@ The Cell Explorer is capable of loading the raw spike and event data which allow
 
 !https://buzsakilab.com/wp/wp-content/uploads/2019/11/Cell-Explorer-spike-dialog.png()!
 
-You can define spike raster plots directly in the Cell Explorer using above dialog, or you can save custom plots that are loaded automatically in the Cell Explorer every time. There is a spikes_template available to get you started: 
+You can define spike raster plots directly in the Cell Explorer using above dialog, or you can save custom plots that are loaded automatically in the Cell Explorer every time. Custom spikes plots are located at +customSpikesPlots/. There is a spikes_template available to get you started: 
 
 <pre><code>function spikePlot = spikes_template
 % This is a example template for creating your own custom spike raster plots
