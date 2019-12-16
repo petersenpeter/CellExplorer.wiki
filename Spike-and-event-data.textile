@@ -4,8 +4,7 @@ The Cell Explorer is capable of loading the raw spike and event data which allow
 
 You can define spike raster plots directly in the Cell Explorer using above dialog, or you can save custom plots that are loaded every time using the template spikes_template.m: 
 
-<pre><code>
-function spikePlot = spikes_template
+<pre><code>function spikePlot = spikes_template
 % This is a example template for creating your own custom spike raster plots
 %
 % OUTPUT
@@ -33,5 +32,4 @@ spikePlot.plotAverage = 0;                  % [binary] show average response
 spikePlot.plotAmplitude = 0;                % [binary] show amplitude for each event on a separate y-axis plot
 spikePlot.plotDuration = 0;                 % [binary] show event duration for each event on a separate y-axis plot
 spikePlot.plotCount = 0;                    % [binary] show spike count for each event on a separate y-axis plot
-end
-</code></pre>
+end</code></pre>
