@@ -40,3 +40,8 @@ PSTHs can be shown for either sessionName.*.psth.mat files or for sessionName.*.
 The raw spiking data can also be loaded. [Click here to learn more about how to generate the spike raster plots](https://github.com/petersenpeter/Cell-Explorer/wiki/Spike-and-event-data).
 ![Rasters](https://buzsakilab.com/wp/wp-content/uploads/2019/12/spikeRaster.png)
 ![Rasters in the Cell Explorer](https://buzsakilab.com/wp/wp-content/uploads/2019/12/spikeRasterCellExplorer.png)
+
+## Group action plots
+![Group action dialog](https://buzsakilab.com/wp/wp-content/uploads/2019/12/Cell-Explorer-group-action-dialog.png)
+### Multiplot options and figure exporting
+![Multiplot options](https://buzsakilab.com/wp/wp-content/uploads/2019/12/Cell-Explorer-group-action-multiplot-dialog.png)
