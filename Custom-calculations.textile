@@ -2,7 +2,7 @@ The Cell Explorer pipeline has a subfolder for calculations to exist outside the
 
 Your metrics has to follow the Cell Explorer "cell_metrics standard":https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics.
 
-<pre><code>function cell_metrics = template(cell_metrics,spikes,spikes_all)
+<pre><code>function cell_metrics = template(cell_metrics,session,spikes,spikes_all)
     % This is a example template for creating your own calculations
     %
     % INPUTS
