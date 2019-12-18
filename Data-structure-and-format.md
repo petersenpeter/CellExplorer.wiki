@@ -51,6 +51,15 @@ A Matlab struct (session), stored in a .mat file: sessionName.session.mat. The s
   * precision : e.g. signed int16.
   * leastSignificantBit : range/precision in µV. Intan system: 0.195µV/bit
   * srLFP : sample rate of the LFP file
+  * electrode : implanted electrodes
+    * siliconProbes : name of the probe
+    * company : company producing the probe
+    * nChannels : number of channels
+    * nShanks : number of shanks
+    * AP_coordinates : Anterior-Posterior coordinates(mm)
+    * ML_coordinates : Medial-Lateral coordinates (mm)
+    * depth : implant depth (mm)
+    * brainRegions : implant brain region acronym (Allen institute Atlas)
 * brainRegions
   * regionAcronym : e.g. CA1 or HIP, Allen institute Atlas
     * brainRegion 
