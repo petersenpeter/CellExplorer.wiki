@@ -7,6 +7,7 @@ Your metrics has to follow the Cell Explorer "cell_metrics standard":https://git
     %
     % INPUTS
     % cell_metrics      cell_metrics struct
+    % session           session struct with session-level metadata
     % spikes            spikes struct filtered by manipulation intervals
     % spikes_all        spikes struct with all spikes
     %
