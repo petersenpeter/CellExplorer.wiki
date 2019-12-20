@@ -44,11 +44,3 @@ UI.settings.autoSaveVarName : 'cell_metrics'
 showHeatmap : boolean
 showLegend : boolean
 showHeatmapColorbar : boolean 
-
-*** Spikes plot definitions
-1. spikesPlots.spikes_pos_vs_phase.x = 'pos_linearized';
-1. spikesPlots.spikes_pos_vs_phase.y = 'theta_phase';
-1. spikesPlots.spikes_pos_vs_phase.x_label = 'Position (cm)';
-1. spikesPlots.spikes_pos_vs_phase.y_label = 'Theta phase';
-1. spikesPlots.spikes_pos_vs_phase.state = '';
-1. spikesPlots.spikes_pos_vs_phase.event = '';
