@@ -2,14 +2,14 @@
 * [Wiki home](https://github.com/petersenpeter/Cell-Explorer/wiki)
   * [Installation](https://github.com/petersenpeter/Cell-Explorer/wiki#installation)
   * [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#try-the-cell-explorer-with-example-data)
-* Cell metrics pipeline
+* [Cell metrics pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
   * [Running the pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
   * [What is calculated](https://github.com/petersenpeter/Cell-Explorer/wiki/Features-calculated)
   * [Data structure and format](https://github.com/petersenpeter/Cell-Explorer/wiki/Data-structure-and-format)
   * [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
   * [Custom calculations](https://github.com/petersenpeter/Cell-Explorer/wiki/Custom-calculations)
   * [Adding your own metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Adding-your-own-metrics)
-* Cell Explorer GUI
+* [Cell Explorer GUI](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-Explorer-capabilities) 
   * [Capabilities](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-Explorer-capabilities)
   * [Interface](https://github.com/petersenpeter/Cell-Explorer/wiki/Interface)
   * [Single cell plot options](https://github.com/petersenpeter/Cell-Explorer/wiki/Single-cell-plot-options)
