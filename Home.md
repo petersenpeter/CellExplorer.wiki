@@ -9,15 +9,15 @@ Download the repository and add it to your Matlab setpath. The pipeline uses CCG
 
 `mex -O CCGHeart.c`
 
-The Cell Explorer GUI and pipeline have no outside dependencies (five required toolboxes are included in the repository in the folder toolboxes).
+The Cell Explorer GUI and pipeline have no outside dependencies (four required toolboxes are included in the repository in the folder toolboxes, and two Matlab toolboxes must be installed manually).
 
 **Toolbox dependencies (all included)**
 * [GUI Layout toolbox](https://www.mathworks.com/matlabcentral/fileexchange/47982-gui-layout-toolbox) (Graphical elements in Cell Explorer)
 * [Curvefit Matlab toolbox](https://www.mathworks.com/help/curvefit/index.html?s_cid=doc_ftr) (ACG fit in pipeline)
 * [JSONLab Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab-a-toolbox-to-encode-decode-json-files) (required for db tools)
 * [UMAP Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap) (clustering in Cell Explorer)
-* [IoSR Matlab toolbox](https://github.com/IoSR-Surrey/MatlabToolbox) (lfp filtering in pipeline)
-* [Signal Processing Toolbox (gausswin)] (https://www.mathworks.com/help/signal/index.html?s_tid=CRUX_lftnav)
+* [IoSR Matlab Toolbox](https://github.com/IoSR-Surrey/MatlabToolbox) (lfp filtering in pipeline)
+* [Signal Processing Toolbox ](https://www.mathworks.com/help/signal/index.html?s_tid=CRUX_lftnav) (gausswin)
 
 ### Try the Cell Explorer with example data
 There is an example dataset included in the repository. Load the mat-file ['cell_metrics_batch.mat'](https://github.com/petersenpeter/Cell-Explorer/tree/master/exampleData) into Matlab and type:
