@@ -9,7 +9,7 @@ Download the repository and add it to your Matlab setpath. The pipeline uses CCG
 
 `mex -O CCGHeart.c`
 
-The Cell Explorer GUI and pipeline have no outside dependencies (four required toolboxes are included in the repository in the folder toolboxes, and two Matlab toolboxes must be installed manually).
+The Cell Explorer GUI and pipeline have uses six toolboxes (four required toolboxes are included in the repository in the folder toolboxes, and two Matlab toolboxes must be installed manually).
 
 **Toolbox dependencies (all included)**
 * [GUI Layout toolbox](https://www.mathworks.com/matlabcentral/fileexchange/47982-gui-layout-toolbox) (Graphical elements in Cell Explorer)
