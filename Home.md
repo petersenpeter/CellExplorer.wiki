@@ -17,6 +17,7 @@ The Cell Explorer GUI and pipeline have no outside dependencies (five required t
 * [JSONLab Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab-a-toolbox-to-encode-decode-json-files) (required for db tools)
 * [UMAP Matlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/71902-uniform-manifold-approximation-and-projection-umap) (clustering in Cell Explorer)
 * [IoSR Matlab toolbox](https://github.com/IoSR-Surrey/MatlabToolbox) (lfp filtering in pipeline)
+* [Signal Processing Toolbox (gausswin)] (https://www.mathworks.com/help/signal/index.html?s_tid=CRUX_lftnav)
 
 ### Try the Cell Explorer with example data
 There is an example dataset included in the repository. Load the mat-file ['cell_metrics_batch.mat'](https://github.com/petersenpeter/Cell-Explorer/tree/master/exampleData) into Matlab and type:
