@@ -5,7 +5,7 @@ The Cell Explorer used a single Matlab struct for handling all cell metrics call
 * waveforms: contains the average waveforms of the cells. raw: raw average waveform. filt: filtered waveforms (highpass filtered above 500Hz).
 * putativeConnections: putative connections determined from cross correlograms. Contains two fields: excitatory and inhibitory, each contains connections pairs. 
 * events: event time series.
-* firingRateMaps: firing rate maps.
+* firingRateMaps: (spatial) firing rate maps.
 * manipulations: manipulations time series.
 * responseCurves: response curves.
 
