@@ -75,8 +75,13 @@ The spatial metrics are all based on average firing rate map.
 * spatialGiniCoeff: Spatial Gini coefficient. Defined as the [Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) of the firing rate map.
 * spatialCoherence: Spatial Coherence. Defined by the degree of correlation between the firing rate map and a hollow convolution with the same map (reference?)
 * spatialPeakRate: Spatial peak firing rate (Hz). Defined as the peak rate from the firing rate map.
-* placeFieldsCount: Number of place fields. Defined as the number of intervals along the firing rate map that fullfills a number of spatial criteria: minimum rate of 2Hz and above 10% of the maximum firing rate bin and minimum of 4 connecting bins. The cell further has to have a spatial coherence greater than 0.6 (Mizuseki et al ?).
+* placeFieldsCount: Number of place fields. Defined as the number of intervals along the firing rate map that fulfills a number of spatial criteria: minimum rate of 2Hz and above 10% of the maximum firing rate bin and minimum of 4 connecting bins. The cell further has to have a spatial coherence greater than 0.6 (Mizuseki et al ?).
 * placeCell: Place cell (binary, determined from the Mizuseki spatial metrics)
+
+### Firing rate stability metrics
+* firingRateGiniCoeff : The Gini coefficient of the firing rate across time.
+* firingRateStd : Standard deviation of the "firing rate across time" divided by the mean. 
+* firingRateInstability : Mean of the absolute differential "firing rate across time" divided by the mean. abs(diff(firingRateAcrossTime))
 
 ### Other metrics
 * Promoter
