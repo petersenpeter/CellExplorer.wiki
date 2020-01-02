@@ -1,3 +1,5 @@
+The public end of the database used for reference data can be accessed without providing credentials, but login credentials are necessary for full functionality.
+
 ## Preparation for using the Buzsaki lab database
 To use the [Buzsaki lab database](https://buzsakilab.com/wp/database/) with the Cell Explorer, there are two necessary steps you have to do in Matlab: add your credentials and define the repository paths. Public reference data can still be used without credentials.
 
