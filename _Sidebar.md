@@ -4,7 +4,6 @@
   * [Introduction](https://github.com/petersenpeter/Cell-Explorer/wiki#try-the-cell-explorer-with-example-data)
 * [Cell metrics pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
   * [Running the pipeline](https://github.com/petersenpeter/Cell-Explorer/wiki/Running-the-cell-metrics-pipeline)
-  * [What is calculated](https://github.com/petersenpeter/Cell-Explorer/wiki/Features-calculated)
   * [Data structure and format](https://github.com/petersenpeter/Cell-Explorer/wiki/Data-structure-and-format)
   * [Standard cell metrics](https://github.com/petersenpeter/Cell-Explorer/wiki/Cell-metrics)
   * [Custom calculations](https://github.com/petersenpeter/Cell-Explorer/wiki/Custom-calculations)
