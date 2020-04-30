@@ -1,1 +1,1 @@
-Please visit the dedicated website: https://petersenpeter.github.io/Cell-Explorer/
+Please visit the dedicated website: https://petersenpeter.github.io/CellExplorer/
